@@ -1,7 +1,7 @@
 {
-  "id": "2026-12-30_1444",
-  "stamp": "30 Dec 2026, 02:44 pm IST",
-  "generatedAt": "2026-12-30T09:14:08.723Z",
+  "id": "2027-01-01_2226",
+  "stamp": "01 Jan 2027, 10:26 pm IST",
+  "generatedAt": "2027-01-01T16:56:39.877Z",
   "provider": "browser",
   "adults": 2,
   "scheduled": "office Mac (Himanshus-MacBook-Air-2.local)",
@@ -9,328 +9,84 @@
   "windows": [
     {
       "key": "D0",
-      "checkIn": "2026-12-30",
-      "checkOut": "2026-12-31",
-      "label": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
+      "checkIn": "2027-01-01",
+      "checkOut": "2027-01-02",
+      "label": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
       "summary": {
         "total": 33,
-        "comparable": 18,
-        "directLowest": 1,
-        "otaLower": 17,
-        "directMissing": 3,
-        "notOnGoogle": 3,
+        "comparable": 21,
+        "directLowest": 12,
+        "otaLower": 9,
+        "directMissing": 5,
+        "notOnGoogle": 4,
         "unavailable": 1,
-        "errors": 8,
-        "pctDirectLowest": 6,
-        "avgGapNearestOta": -6.3,
-        "avgGapWhereDirectLowest": 3.5,
-        "avgGapWhereOtaLowest": -8.9
+        "errors": 2,
+        "pctDirectLowest": 57,
+        "avgGapNearestOta": 8.7,
+        "avgGapWhereDirectLowest": 12.6,
+        "avgGapWhereOtaLowest": -3.7
       },
       "rows": [
         {
-          "id": "autograph-rishikesh",
-          "name": "Saltstayz Autograph - Rishikesh Near Triveni Ghat",
-          "brand": "Autograph",
-          "city": "Rishikesh",
-          "matchedName": "Saltstayz Autograph - Rishikesh",
+          "id": "premier-noida-sector-135-expressway",
+          "name": "Saltstayz Premier Noida Sector 135 Expressway",
+          "brand": "Premier",
+          "city": "Noida",
+          "matchedName": "Saltstayz Premier— Noida Sector 135 Expressway",
           "nameMismatch": false,
-          "direct": 14001,
+          "direct": 2344,
           "otas": {
-            "makemytrip": 15525,
-            "goibibo": 15029,
-            "agoda": 20075,
-            "booking": 18034,
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 2285,
+            "booking": 2024,
             "ixigo": null,
             "cleartrip": null
           },
           "others": [
             {
-              "source": "Yatra",
-              "price": 10707
+              "source": "sg.Bluepillow.com",
+              "price": 2075
             }
           ],
           "lowest": {
-            "source": "Yatra",
-            "price": 10707,
-            "raw": "Yatra.com | ₹10,707"
+            "source": "Booking.com",
+            "price": 2024,
+            "raw": "Booking.com | Member discount available | , | ₹2,024 | Get price | Agoda | ₹2,285"
           },
           "status": "ota_lower",
           "deviations": [
             {
-              "source": "Yatra",
-              "price": 10707,
-              "gapRupees": 3294,
-              "gapPercent": 23.5,
+              "source": "Booking.com",
+              "price": 2024,
+              "gapRupees": 320,
+              "gapPercent": 13.7,
+              "tracked": true,
+              "kind": "ota_lower",
+              "raw": "Booking.com | Member discount available | , | ₹2,024 | Get price | Agoda | ₹2,285",
+              "listed": 2024,
+              "allIn": null
+            },
+            {
+              "source": "sg.Bluepillow.com",
+              "price": 2075,
+              "gapRupees": 269,
+              "gapPercent": 11.5,
               "tracked": false,
               "kind": "ota_lower",
-              "raw": "Yatra.com | ₹10,707",
-              "listed": 10707,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹15,525",
-              "listed": 15525,
-              "allIn": null
-            },
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹20,075",
-              "listed": 20075,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free Wi-Fi | ₹18,034",
-              "listed": 18034,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹15,029",
-              "listed": 15029,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Autograph - Rishikesh | Official site | ₹14,001",
-          "directListed": 14001,
-          "directMember": null
-        },
-        {
-          "id": "premier-millenium-city-centre",
-          "name": "Saltstayz Premier Millenium City Centre",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Premier - Millenium City Centre",
-          "nameMismatch": false,
-          "direct": 2888,
-          "otas": {
-            "makemytrip": 3005,
-            "goibibo": 3104,
-            "agoda": 2336,
-            "booking": 3621,
-            "ixigo": 2602,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Agoda",
-            "price": 2336,
-            "raw": "Agoda | ₹2,336"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "Agoda",
-              "price": 2336,
-              "gapRupees": 552,
-              "gapPercent": 19.1,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "Agoda | ₹2,336",
-              "listed": 2336,
-              "allIn": null
-            },
-            {
-              "source": "ixigo",
-              "price": 2602,
-              "gapRupees": 286,
-              "gapPercent": 9.9,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "ixigo | ₹2,602",
-              "listed": 2602,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "booking": {
-              "raw": "Booking.com | Free Wi-Fi | Member discount available | ₹3,621 | Get price | Agoda | ₹2,336",
-              "listed": 3621,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹3,005",
-              "listed": 3005,
-              "allIn": null
-            },
-            "agoda": {
-              "raw": "Agoda | ₹2,336",
-              "listed": 2336,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹2,602",
-              "listed": 2602,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹3,104",
-              "listed": 3104,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Millenium City Centre | Official site | ₹2,888",
-          "directListed": 2888,
-          "directMember": null
-        },
-        {
-          "id": "premier-medicity",
-          "name": "Saltstayz Premier - Medicity (Near Medanta)",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Premier - Medicity",
-          "nameMismatch": false,
-          "direct": 2283,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 2971,
-            "booking": 2631,
-            "ixigo": 1966,
-            "cleartrip": 2114
-          },
-          "others": [],
-          "lowest": {
-            "source": "ixigo",
-            "price": 1966,
-            "raw": "ixigo | ₹1,966"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "ixigo",
-              "price": 1966,
-              "gapRupees": 317,
-              "gapPercent": 13.9,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "ixigo | ₹1,966",
-              "listed": 1966,
-              "allIn": null
-            },
-            {
-              "source": "Cleartrip",
-              "price": 2114,
-              "gapRupees": 169,
-              "gapPercent": 7.4,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "Cleartrip.com | ₹2,114",
-              "listed": 2114,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | ₹2,971",
-              "listed": 2971,
-              "allIn": null
-            },
-            "cleartrip": {
-              "raw": "Cleartrip.com | ₹2,114",
-              "listed": 2114,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free Wi-Fi · 3 guests | Member discount available | ₹2,631 | Get price | Expedia.co.in | Book with Expedia.co.in to get these at no extra cost: Wi",
-              "listed": 2631,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹1,966",
-              "listed": 1966,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Medicity | Official site | ₹2,283",
-          "directListed": 2283,
-          "directMember": null
-        },
-        {
-          "id": "premier-faridabad-sarita-vihar",
-          "name": "Saltstayz Premier Faridabad Near Sarita Vihar",
-          "brand": "Premier",
-          "city": "Faridabad",
-          "matchedName": "Saltstayz Premier Faridabad Sector 28",
-          "nameMismatch": false,
-          "direct": 2671,
-          "otas": {
-            "makemytrip": 2752,
-            "goibibo": 2595,
-            "agoda": 2505,
-            "booking": 2353,
-            "ixigo": 2498,
-            "cleartrip": 2566
-          },
-          "others": [],
-          "lowest": {
-            "source": "Booking.com",
-            "price": 2353,
-            "raw": "Booking.com | Free Wi-Fi | ₹2,353"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "Booking.com",
-              "price": 2353,
-              "gapRupees": 318,
-              "gapPercent": 11.9,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "Booking.com | Free Wi-Fi | ₹2,353",
-              "listed": 2353,
-              "allIn": null
-            },
-            {
-              "source": "ixigo",
-              "price": 2498,
-              "gapRupees": 173,
-              "gapPercent": 6.5,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "ixigo | ₹2,498",
-              "listed": 2498,
+              "raw": "sg.Bluepillow.com | ₹2,075",
+              "listed": 2075,
               "allIn": null
             },
             {
               "source": "Agoda",
-              "price": 2505,
-              "gapRupees": 166,
-              "gapPercent": 6.2,
+              "price": 2285,
+              "gapRupees": 59,
+              "gapPercent": 2.5,
               "tracked": true,
               "kind": "ota_lower",
-              "raw": "Agoda | Free Wi-Fi | ₹2,505",
-              "listed": 2505,
-              "allIn": null
-            },
-            {
-              "source": "Cleartrip",
-              "price": 2566,
-              "gapRupees": 105,
-              "gapPercent": 3.9,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "Cleartrip.com | ₹2,566",
-              "listed": 2566,
-              "allIn": null
-            },
-            {
-              "source": "Goibibo",
-              "price": 2595,
-              "gapRupees": 76,
-              "gapPercent": 2.8,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "Goibibo.com | ₹2,595",
-              "listed": 2595,
+              "raw": "Agoda | Free breakfast | ₹2,285",
+              "listed": 2285,
               "allIn": null
             }
           ],
@@ -339,389 +95,18 @@
           "basis": "listed",
           "otaRaw": {
             "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹2,505",
-              "listed": 2505,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹2,752",
-              "listed": 2752,
+              "raw": "Agoda | Free breakfast | ₹2,285",
+              "listed": 2285,
               "allIn": null
             },
             "booking": {
-              "raw": "Booking.com | Free Wi-Fi | ₹2,353",
-              "listed": 2353,
-              "allIn": null
-            },
-            "cleartrip": {
-              "raw": "Cleartrip.com | ₹2,566",
-              "listed": 2566,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹2,498",
-              "listed": 2498,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹2,595",
-              "listed": 2595,
+              "raw": "Booking.com | Member discount available | , | ₹2,024 | Get price | Agoda | ₹2,285",
+              "listed": 2024,
               "allIn": null
             }
           },
-          "directRaw": "Saltstayz Premier Faridabad Sector 28 | Official site | ₹2,671",
-          "directListed": 2671,
-          "directMember": null
-        },
-        {
-          "id": "autograph-advant-sector-144",
-          "name": "Saltstayz Autograph - Advant & Sector 144",
-          "brand": "Autograph",
-          "city": "Noida",
-          "matchedName": "Saltstayz Autograph- Advant & Sector 144",
-          "nameMismatch": false,
-          "direct": 2661,
-          "otas": {
-            "makemytrip": 2393,
-            "goibibo": 2886,
-            "agoda": 3156,
-            "booking": 2709,
-            "ixigo": 2590,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "MakeMyTrip",
-            "price": 2393,
-            "raw": "MakeMyTrip.com | ₹2,393"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "MakeMyTrip",
-              "price": 2393,
-              "gapRupees": 268,
-              "gapPercent": 10.1,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "MakeMyTrip.com | ₹2,393",
-              "listed": 2393,
-              "allIn": null
-            },
-            {
-              "source": "ixigo",
-              "price": 2590,
-              "gapRupees": 71,
-              "gapPercent": 2.7,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "ixigo | ₹2,590",
-              "listed": 2590,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹3,156",
-              "listed": 3156,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 30 Dec · Free Wi-Fi | ₹2,709",
-              "listed": 2709,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹2,393",
-              "listed": 2393,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹2,590",
-              "listed": 2590,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹2,886",
-              "listed": 2886,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Autograph- Advant & Sector 144 | Official site | ₹2,661",
-          "directListed": 2661,
-          "directMember": null
-        },
-        {
-          "id": "premier-paschim-vihar",
-          "name": "Saltstayz Premier - Paschim Vihar",
-          "brand": "Premier",
-          "city": "New Delhi",
-          "matchedName": "Saltstayz Premier - Paschim Vihar",
-          "nameMismatch": false,
-          "direct": 3216,
-          "otas": {
-            "makemytrip": 2894,
-            "goibibo": 3231,
-            "agoda": 3817,
-            "booking": 3276,
-            "ixigo": 2936,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "MakeMyTrip",
-            "price": 2894,
-            "raw": "MakeMyTrip.com | ₹2,894"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "MakeMyTrip",
-              "price": 2894,
-              "gapRupees": 322,
-              "gapPercent": 10,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "MakeMyTrip.com | ₹2,894",
-              "listed": 2894,
-              "allIn": null
-            },
-            {
-              "source": "ixigo",
-              "price": 2936,
-              "gapRupees": 280,
-              "gapPercent": 8.7,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "ixigo | ₹2,936",
-              "listed": 2936,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹2,894",
-              "listed": 2894,
-              "allIn": null
-            },
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹3,817",
-              "listed": 3817,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹3,231",
-              "listed": 3231,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free Wi-Fi | ₹3,276",
-              "listed": 3276,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹2,936",
-              "listed": 2936,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Paschim Vihar | Official site | ₹3,216",
-          "directListed": 3216,
-          "directMember": null
-        },
-        {
-          "id": "premier-naraina",
-          "name": "Saltstayz Premier - Naraina, Central Delhi",
-          "brand": "Premier",
-          "city": "New Delhi",
-          "matchedName": "Saltstayz Premier - Naraina, Central Delhi",
-          "nameMismatch": false,
-          "direct": 2858,
-          "otas": {
-            "makemytrip": 2575,
-            "goibibo": 2808,
-            "agoda": null,
-            "booking": 3228,
-            "ixigo": 2781,
-            "cleartrip": 3270
-          },
-          "others": [],
-          "lowest": {
-            "source": "MakeMyTrip",
-            "price": 2575,
-            "raw": "MakeMyTrip.com | ₹2,575"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "MakeMyTrip",
-              "price": 2575,
-              "gapRupees": 283,
-              "gapPercent": 9.9,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "MakeMyTrip.com | ₹2,575",
-              "listed": 2575,
-              "allIn": null
-            },
-            {
-              "source": "ixigo",
-              "price": 2781,
-              "gapRupees": 77,
-              "gapPercent": 2.7,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "ixigo | ₹2,781",
-              "listed": 2781,
-              "allIn": null
-            },
-            {
-              "source": "Goibibo",
-              "price": 2808,
-              "gapRupees": 50,
-              "gapPercent": 1.7,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "Goibibo.com | ₹2,808",
-              "listed": 2808,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "booking": {
-              "raw": "Booking.com | Free Wi-Fi | Member discount available | ₹3,228 | Get price | Agoda | Free Wi-Fi | ₹3,396",
-              "listed": 3228,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹2,575",
-              "listed": 2575,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹2,781",
-              "listed": 2781,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹2,808",
-              "listed": 2808,
-              "allIn": null
-            },
-            "cleartrip": {
-              "raw": "Cleartrip.com | ₹3,270",
-              "listed": 3270,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Naraina, Central Delhi | Official site | ₹2,858",
-          "directListed": 2858,
-          "directMember": null
-        },
-        {
-          "id": "select-golf-course-road-sector-57",
-          "name": "Saltstayz Select - Golf Course Road & Sector 57",
-          "brand": "Select",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Select",
-          "nameMismatch": false,
-          "direct": 1658,
-          "otas": {
-            "makemytrip": 1554,
-            "goibibo": 1819,
-            "agoda": 1928,
-            "booking": 1506,
-            "ixigo": 1650,
-            "cleartrip": 1882
-          },
-          "others": [],
-          "lowest": {
-            "source": "Booking.com",
-            "price": 1506,
-            "raw": "Booking.com | Free Wi-Fi | ₹1,506"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "Booking.com",
-              "price": 1506,
-              "gapRupees": 152,
-              "gapPercent": 9.2,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "Booking.com | Free Wi-Fi | ₹1,506",
-              "listed": 1506,
-              "allIn": null
-            },
-            {
-              "source": "MakeMyTrip",
-              "price": 1554,
-              "gapRupees": 104,
-              "gapPercent": 6.3,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "MakeMyTrip.com | 3 guests | ₹1,554",
-              "listed": 1554,
-              "allIn": null
-            },
-            {
-              "source": "ixigo",
-              "price": 1650,
-              "gapRupees": 8,
-              "gapPercent": 0.5,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "ixigo | ₹1,650",
-              "listed": 1650,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹1,928",
-              "listed": 1928,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | 3 guests | ₹1,554",
-              "listed": 1554,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free Wi-Fi | ₹1,506",
-              "listed": 1506,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹1,819",
-              "listed": 1819,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹1,650",
-              "listed": 1650,
-              "allIn": null
-            },
-            "cleartrip": {
-              "raw": "Cleartrip.com | ₹1,882",
-              "listed": 1882,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Select | Official site | ₹1,658",
-          "directListed": 1658,
+          "directRaw": "Saltstayz Premier— Noida Sector 135 Expressway | Official site | ₹2,344",
+          "directListed": 2344,
           "directMember": null
         },
         {
@@ -731,70 +116,37 @@
           "city": "Gurugram",
           "matchedName": "Saltstayz Premier - Arjun Marg",
           "nameMismatch": false,
-          "direct": 2369,
+          "direct": 2485,
           "otas": {
-            "makemytrip": 2174,
-            "goibibo": 2269,
-            "agoda": 2812,
-            "booking": 2673,
-            "ixigo": 2174,
-            "cleartrip": 2687
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 2858,
+            "booking": 2531,
+            "ixigo": null,
+            "cleartrip": null
           },
           "others": [
             {
               "source": "Yatra",
-              "price": 2271
+              "price": 2383
             }
           ],
           "lowest": {
-            "source": "MakeMyTrip",
-            "price": 2174,
-            "raw": "MakeMyTrip.com | ₹2,174"
+            "source": "Yatra",
+            "price": 2383,
+            "raw": "Yatra.com | ₹2,383"
           },
           "status": "ota_lower",
           "deviations": [
             {
-              "source": "MakeMyTrip",
-              "price": 2174,
-              "gapRupees": 195,
-              "gapPercent": 8.2,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "MakeMyTrip.com | ₹2,174",
-              "listed": 2174,
-              "allIn": null
-            },
-            {
-              "source": "ixigo",
-              "price": 2174,
-              "gapRupees": 195,
-              "gapPercent": 8.2,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "ixigo | ₹2,174",
-              "listed": 2174,
-              "allIn": null
-            },
-            {
-              "source": "Goibibo",
-              "price": 2269,
-              "gapRupees": 100,
-              "gapPercent": 4.2,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "Goibibo.com | ₹2,269",
-              "listed": 2269,
-              "allIn": null
-            },
-            {
               "source": "Yatra",
-              "price": 2271,
-              "gapRupees": 98,
+              "price": 2383,
+              "gapRupees": 102,
               "gapPercent": 4.1,
               "tracked": false,
               "kind": "ota_lower",
-              "raw": "Yatra.com | ₹2,271",
-              "listed": 2271,
+              "raw": "Yatra.com | ₹2,383",
+              "listed": 2383,
               "allIn": null
             }
           ],
@@ -803,362 +155,18 @@
           "basis": "listed",
           "otaRaw": {
             "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹2,812",
-              "listed": 2812,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹2,174",
-              "listed": 2174,
+              "raw": "Agoda | Free Wi-Fi | ₹2,858",
+              "listed": 2858,
               "allIn": null
             },
             "booking": {
-              "raw": "Booking.com | ₹2,673",
-              "listed": 2673,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹2,174",
-              "listed": 2174,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹2,269",
-              "listed": 2269,
-              "allIn": null
-            },
-            "cleartrip": {
-              "raw": "Cleartrip.com | ₹2,687",
-              "listed": 2687,
+              "raw": "Booking.com | ₹2,531",
+              "listed": 2531,
               "allIn": null
             }
           },
-          "directRaw": "Saltstayz Premier - Arjun Marg | Official site | ₹2,369",
-          "directListed": 2369,
-          "directMember": null
-        },
-        {
-          "id": "premier-cyber-hub",
-          "name": "Saltstayz Premier - Cyber Hub",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Premier - Cyber Hub",
-          "nameMismatch": false,
-          "direct": 2500,
-          "otas": {
-            "makemytrip": 2603,
-            "goibibo": 2454,
-            "agoda": 2822,
-            "booking": 3134,
-            "ixigo": 2298,
-            "cleartrip": 2838
-          },
-          "others": [],
-          "lowest": {
-            "source": "ixigo",
-            "price": 2298,
-            "raw": "ixigo | ₹2,298"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "ixigo",
-              "price": 2298,
-              "gapRupees": 202,
-              "gapPercent": 8.1,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "ixigo | ₹2,298",
-              "listed": 2298,
-              "allIn": null
-            },
-            {
-              "source": "Goibibo",
-              "price": 2454,
-              "gapRupees": 46,
-              "gapPercent": 1.8,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "Goibibo.com | ₹2,454",
-              "listed": 2454,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹2,822",
-              "listed": 2822,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free Wi-Fi | Member discount available | ₹3,134 | Get price | MakeMyTrip.com | ₹2,603",
-              "listed": 3134,
-              "allIn": null
-            },
-            "cleartrip": {
-              "raw": "Cleartrip.com | ₹2,838",
-              "listed": 2838,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹2,298",
-              "listed": 2298,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹2,603",
-              "listed": 2603,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹2,454",
-              "listed": 2454,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Cyber Hub | Official site | ₹2,500",
-          "directListed": 2500,
-          "directMember": null
-        },
-        {
-          "id": "premier-sector-50-golf-course-ext-road",
-          "name": "Saltstayz Premier - Sector 50 & Golf Course Ext Road",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Premier - Sector 50",
-          "nameMismatch": false,
-          "direct": 2066,
-          "otas": {
-            "makemytrip": 1901,
-            "goibibo": 2292,
-            "agoda": 2506,
-            "booking": 2151,
-            "ixigo": null,
-            "cleartrip": 2348
-          },
-          "others": [],
-          "lowest": {
-            "source": "MakeMyTrip",
-            "price": 1901,
-            "raw": "MakeMyTrip.com | ₹1,901"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "MakeMyTrip",
-              "price": 1901,
-              "gapRupees": 165,
-              "gapPercent": 8,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "MakeMyTrip.com | ₹1,901",
-              "listed": 1901,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹2,506",
-              "listed": 2506,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹1,901",
-              "listed": 1901,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 30 Dec · Free Wi-Fi | ₹2,151",
-              "listed": 2151,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹2,292",
-              "listed": 2292,
-              "allIn": null
-            },
-            "cleartrip": {
-              "raw": "Cleartrip.com | ₹2,348",
-              "listed": 2348,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Sector 50 | Official site | ₹2,066",
-          "directListed": 2066,
-          "directMember": null
-        },
-        {
-          "id": "premier-bengaluru-hebbal",
-          "name": "Saltstayz Premier - Bengaluru Hebbal Airport Road",
-          "brand": "Premier",
-          "city": "Bengaluru",
-          "matchedName": "Saltstayz Premier Bengaluru, Hebbal, Airport Road",
-          "nameMismatch": false,
-          "direct": 3422,
-          "otas": {
-            "makemytrip": 3400,
-            "goibibo": 3519,
-            "agoda": 3954,
-            "booking": 3502,
-            "ixigo": 3262,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "ixigo",
-            "price": 3262,
-            "raw": "ixigo | ₹3,262"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "ixigo",
-              "price": 3262,
-              "gapRupees": 160,
-              "gapPercent": 4.7,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "ixigo | ₹3,262",
-              "listed": 3262,
-              "allIn": null
-            },
-            {
-              "source": "MakeMyTrip",
-              "price": 3400,
-              "gapRupees": 22,
-              "gapPercent": 0.6,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "MakeMyTrip.com | ₹3,400",
-              "listed": 3400,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free breakfast | ₹3,954",
-              "listed": 3954,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹3,400",
-              "listed": 3400,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 30 Dec · Free Wi-Fi · Free breakfast | Member discount available | ₹3,502 | Get price | Expedia.co.in | Book with Expedia.",
-              "listed": 3502,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹3,262",
-              "listed": 3262,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹3,519",
-              "listed": 3519,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier Bengaluru, Hebbal, Airport Road | Official site | ₹3,422",
-          "directListed": 3422,
-          "directMember": null
-        },
-        {
-          "id": "premier-golf-course-road-sector-42",
-          "name": "Saltstayz Premier - Golf Course Road & Sector 42",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Premier - Golf Course Road & Sector 42",
-          "nameMismatch": false,
-          "direct": 2853,
-          "otas": {
-            "makemytrip": 2743,
-            "goibibo": null,
-            "agoda": 2790,
-            "booking": 2864,
-            "ixigo": null,
-            "cleartrip": 2851
-          },
-          "others": [],
-          "lowest": {
-            "source": "MakeMyTrip",
-            "price": 2743,
-            "raw": "MakeMyTrip.com | ₹2,743"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "MakeMyTrip",
-              "price": 2743,
-              "gapRupees": 110,
-              "gapPercent": 3.9,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "MakeMyTrip.com | ₹2,743",
-              "listed": 2743,
-              "allIn": null
-            },
-            {
-              "source": "Agoda",
-              "price": 2790,
-              "gapRupees": 63,
-              "gapPercent": 2.2,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "Agoda | Free Wi-Fi | ₹2,790",
-              "listed": 2790,
-              "allIn": null
-            },
-            {
-              "source": "Cleartrip",
-              "price": 2851,
-              "gapRupees": 2,
-              "gapPercent": 0.1,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "Cleartrip.com | ₹2,851",
-              "listed": 2851,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹2,790",
-              "listed": 2790,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free Wi-Fi | ₹2,864",
-              "listed": 2864,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹2,743",
-              "listed": 2743,
-              "allIn": null
-            },
-            "cleartrip": {
-              "raw": "Cleartrip.com | ₹2,851",
-              "listed": 2851,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Golf Course Road & Sector 42 | Official site | ₹2,853",
-          "directListed": 2853,
+          "directRaw": "Saltstayz Premier - Arjun Marg | Official site | ₹2,485",
+          "directListed": 2485,
           "directMember": null
         },
         {
@@ -1168,48 +176,52 @@
           "city": "Gurugram",
           "matchedName": "Saltstayz Premier - Galleria Market Road & Sector 27",
           "nameMismatch": false,
-          "direct": 2258,
+          "direct": 2162,
           "otas": {
-            "makemytrip": 2376,
-            "goibibo": 2451,
-            "agoda": 2547,
-            "booking": 3021,
-            "ixigo": 2196,
-            "cleartrip": 2562
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 2907,
+            "booking": 3213,
+            "ixigo": null,
+            "cleartrip": null
           },
           "others": [
             {
               "source": "Yatra",
-              "price": 2183
+              "price": 2073
+            },
+            {
+              "source": "Expedia",
+              "price": 2075
             }
           ],
           "lowest": {
             "source": "Yatra",
-            "price": 2183,
-            "raw": "Yatra.com | ₹2,183"
+            "price": 2073,
+            "raw": "Yatra.com | ₹2,073"
           },
           "status": "ota_lower",
           "deviations": [
             {
               "source": "Yatra",
-              "price": 2183,
-              "gapRupees": 75,
-              "gapPercent": 3.3,
+              "price": 2073,
+              "gapRupees": 89,
+              "gapPercent": 4.1,
               "tracked": false,
               "kind": "ota_lower",
-              "raw": "Yatra.com | ₹2,183",
-              "listed": 2183,
+              "raw": "Yatra.com | ₹2,073",
+              "listed": 2073,
               "allIn": null
             },
             {
-              "source": "ixigo",
-              "price": 2196,
-              "gapRupees": 62,
-              "gapPercent": 2.7,
-              "tracked": true,
+              "source": "Expedia",
+              "price": 2075,
+              "gapRupees": 87,
+              "gapPercent": 4,
+              "tracked": false,
               "kind": "ota_lower",
-              "raw": "ixigo | ₹2,196",
-              "listed": 2196,
+              "raw": "Expedia.com.sg | Book with Expedia.com.sg to get these at no extra cost: Wi-Fi and parking | ₹2,075",
+              "listed": 2075,
               "allIn": null
             }
           ],
@@ -1218,154 +230,64 @@
           "basis": "listed",
           "otaRaw": {
             "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹2,547",
-              "listed": 2547,
+              "raw": "Agoda | Free Wi-Fi | ₹2,907",
+              "listed": 2907,
               "allIn": null
             },
             "booking": {
-              "raw": "Booking.com | Free cancellation until 30 Dec · Free Wi-Fi · 3 guests | ₹3,021",
-              "listed": 3021,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹2,376",
-              "listed": 2376,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹2,451",
-              "listed": 2451,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹2,196",
-              "listed": 2196,
-              "allIn": null
-            },
-            "cleartrip": {
-              "raw": "Cleartrip.com | ₹2,562",
-              "listed": 2562,
+              "raw": "Booking.com | Free Wi-Fi · 3 guests | ₹3,213",
+              "listed": 3213,
               "allIn": null
             }
           },
-          "directRaw": "Saltstayz Premier - Galleria Market Road & Sector 27 | Official site | ₹2,258",
-          "directListed": 2258,
+          "directRaw": "Saltstayz Premier - Galleria Market Road & Sector 27 | Official site | ₹2,162",
+          "directListed": 2162,
           "directMember": null
         },
         {
-          "id": "premier-near-sector-44-corporate-hub",
-          "name": "Saltstayz Premier Near Sector 44 Corporate Hub",
+          "id": "premier-golf-course-road-sector-42",
+          "name": "Saltstayz Premier - Golf Course Road & Sector 42",
           "brand": "Premier",
           "city": "Gurugram",
-          "matchedName": "Saltstayz Residences Sector 45",
+          "matchedName": "Saltstayz Premier - Golf Course Road & Sector 42",
           "nameMismatch": false,
-          "direct": 2621,
+          "direct": 2575,
           "otas": {
-            "makemytrip": 2544,
-            "goibibo": 2634,
-            "agoda": 3711,
-            "booking": 2958,
-            "ixigo": 2551,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "MakeMyTrip",
-            "price": 2544,
-            "raw": "MakeMyTrip.com | ₹2,544"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "MakeMyTrip",
-              "price": 2544,
-              "gapRupees": 77,
-              "gapPercent": 2.9,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "MakeMyTrip.com | ₹2,544",
-              "listed": 2544,
-              "allIn": null
-            },
-            {
-              "source": "ixigo",
-              "price": 2551,
-              "gapRupees": 70,
-              "gapPercent": 2.7,
-              "tracked": true,
-              "kind": "ota_lower",
-              "raw": "ixigo | ₹2,551",
-              "listed": 2551,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹2,544",
-              "listed": 2544,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free Wi-Fi | ₹2,958",
-              "listed": 2958,
-              "allIn": null
-            },
-            "agoda": {
-              "raw": "Agoda | ₹3,711",
-              "listed": 3711,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹2,551",
-              "listed": 2551,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹2,634",
-              "listed": 2634,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Residences Sector 45 | Official site | ₹2,621",
-          "directListed": 2621,
-          "directMember": null
-        },
-        {
-          "id": "premier-pitampura",
-          "name": "Saltstayz Premier - Pitampura",
-          "brand": "Premier",
-          "city": "New Delhi",
-          "matchedName": "Saltstayz Premier- Pitampura",
-          "nameMismatch": false,
-          "direct": 2586,
-          "otas": {
-            "makemytrip": 2781,
-            "goibibo": 2658,
-            "agoda": 2915,
+            "makemytrip": null,
+            "goibibo": 2642,
+            "agoda": 3293,
             "booking": 2916,
-            "ixigo": 2520,
-            "cleartrip": null
+            "ixigo": 2484,
+            "cleartrip": 2570
           },
           "others": [],
           "lowest": {
             "source": "ixigo",
-            "price": 2520,
-            "raw": "ixigo | ₹2,520"
+            "price": 2484,
+            "raw": "ixigo | ₹2,484"
           },
           "status": "ota_lower",
           "deviations": [
             {
               "source": "ixigo",
-              "price": 2520,
-              "gapRupees": 66,
-              "gapPercent": 2.6,
+              "price": 2484,
+              "gapRupees": 91,
+              "gapPercent": 3.5,
               "tracked": true,
               "kind": "ota_lower",
-              "raw": "ixigo | ₹2,520",
-              "listed": 2520,
+              "raw": "ixigo | ₹2,484",
+              "listed": 2484,
+              "allIn": null
+            },
+            {
+              "source": "Cleartrip",
+              "price": 2570,
+              "gapRupees": 5,
+              "gapPercent": 0.2,
+              "tracked": true,
+              "kind": "ota_lower",
+              "raw": "Cleartrip.com | ₹2,570",
+              "listed": 2570,
               "allIn": null
             }
           ],
@@ -1373,34 +295,89 @@
           "pricesFor": null,
           "basis": "listed",
           "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹2,915",
-              "listed": 2915,
-              "allIn": null
-            },
             "booking": {
-              "raw": "Booking.com | Member discount available | ₹2,916 | Get price | MakeMyTrip.com | ₹2,781",
+              "raw": "Booking.com | Free Wi-Fi | ₹2,916",
               "listed": 2916,
               "allIn": null
             },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹2,658",
-              "listed": 2658,
+            "agoda": {
+              "raw": "Agoda | Free Wi-Fi | ₹3,293",
+              "listed": 3293,
               "allIn": null
             },
             "ixigo": {
-              "raw": "ixigo | ₹2,520",
-              "listed": 2520,
+              "raw": "ixigo | ₹2,484",
+              "listed": 2484,
               "allIn": null
             },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹2,781",
-              "listed": 2781,
+            "cleartrip": {
+              "raw": "Cleartrip.com | ₹2,570",
+              "listed": 2570,
+              "allIn": null
+            },
+            "goibibo": {
+              "raw": "Goibibo.com | ₹2,642",
+              "listed": 2642,
               "allIn": null
             }
           },
-          "directRaw": "Saltstayz Premier- Pitampura | Official site | ₹2,586",
-          "directListed": 2586,
+          "directRaw": "Saltstayz Premier - Golf Course Road & Sector 42 | Official site | ₹2,575",
+          "directListed": 2575,
+          "directMember": null
+        },
+        {
+          "id": "trinity-chandigarh-mohali",
+          "name": "Saltstayz Trinity - Chandigarh Mohali",
+          "brand": "Trinity",
+          "city": "Mohali",
+          "matchedName": "Saltstayz Trinity - Chandigarh & Mohali",
+          "nameMismatch": false,
+          "direct": 5035,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 5504,
+            "booking": 4875,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Booking.com",
+            "price": 4875,
+            "raw": "Booking.com | Free Wi-Fi | ₹4,875"
+          },
+          "status": "ota_lower",
+          "deviations": [
+            {
+              "source": "Booking.com",
+              "price": 4875,
+              "gapRupees": 160,
+              "gapPercent": 3.2,
+              "tracked": true,
+              "kind": "ota_lower",
+              "raw": "Booking.com | Free Wi-Fi | ₹4,875",
+              "listed": 4875,
+              "allIn": null
+            }
+          ],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | ₹4,875",
+              "listed": 4875,
+              "allIn": null
+            },
+            "agoda": {
+              "raw": "Agoda | ₹5,504",
+              "listed": 5504,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Trinity - Chandigarh & Mohali | Official site | ₹5,035",
+          "directListed": 5035,
           "directMember": null
         },
         {
@@ -1410,37 +387,97 @@
           "city": "Gurugram",
           "matchedName": "Saltstayz Premier - Golf course extension road",
           "nameMismatch": false,
-          "direct": 2177,
+          "direct": 2253,
           "otas": {
-            "makemytrip": 2340,
-            "goibibo": 2212,
-            "agoda": 2765,
-            "booking": 2217,
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 2871,
+            "booking": 2297,
             "ixigo": null,
-            "cleartrip": 2473
+            "cleartrip": null
           },
           "others": [
             {
               "source": "Yatra",
-              "price": 2141
+              "price": 2199
             }
           ],
           "lowest": {
             "source": "Yatra",
-            "price": 2141,
-            "raw": "Yatra.com | ₹2,141"
+            "price": 2199,
+            "raw": "Yatra.com | ₹2,199"
           },
           "status": "ota_lower",
           "deviations": [
             {
               "source": "Yatra",
-              "price": 2141,
-              "gapRupees": 36,
-              "gapPercent": 1.7,
+              "price": 2199,
+              "gapRupees": 54,
+              "gapPercent": 2.4,
               "tracked": false,
               "kind": "ota_lower",
-              "raw": "Yatra.com | ₹2,141",
-              "listed": 2141,
+              "raw": "Yatra.com | ₹2,199",
+              "listed": 2199,
+              "allIn": null
+            }
+          ],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | ₹2,297",
+              "listed": 2297,
+              "allIn": null
+            },
+            "agoda": {
+              "raw": "Agoda | ₹2,871",
+              "listed": 2871,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Premier - Golf course extension road | Official site | ₹2,253",
+          "directListed": 2253,
+          "directMember": null
+        },
+        {
+          "id": "select-malcha-chanakyapuri",
+          "name": "Saltstayz Select - Malcha & Chanakyapuri",
+          "brand": "Select",
+          "city": "New Delhi",
+          "matchedName": "Saltstayz Select - Malcha & Chankyapuri",
+          "nameMismatch": false,
+          "direct": 4118,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 5332,
+            "booking": 4722,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [
+            {
+              "source": "Trip.com",
+              "price": 4054
+            }
+          ],
+          "lowest": {
+            "source": "Trip.com",
+            "price": 4054,
+            "raw": "Trip.com | ₹4,054"
+          },
+          "status": "ota_lower",
+          "deviations": [
+            {
+              "source": "Trip.com",
+              "price": 4054,
+              "gapRupees": 64,
+              "gapPercent": 1.6,
+              "tracked": false,
+              "kind": "ota_lower",
+              "raw": "Trip.com | ₹4,054",
+              "listed": 4054,
               "allIn": null
             }
           ],
@@ -1449,33 +486,73 @@
           "basis": "listed",
           "otaRaw": {
             "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹2,765",
-              "listed": 2765,
+              "raw": "Agoda | Free Wi-Fi | ₹5,332",
+              "listed": 5332,
               "allIn": null
             },
             "booking": {
-              "raw": "Booking.com | Free Wi-Fi | ₹2,217",
-              "listed": 2217,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | 3 guests | ₹2,340",
-              "listed": 2340,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | 4 guests | ₹2,212",
-              "listed": 2212,
-              "allIn": null
-            },
-            "cleartrip": {
-              "raw": "Cleartrip.com | ₹2,473",
-              "listed": 2473,
+              "raw": "Booking.com | Member discount available | , | ₹4,722 | Get price | Yatra.com | ₹4,550",
+              "listed": 4722,
               "allIn": null
             }
           },
-          "directRaw": "Saltstayz Premier - Golf course extension road | Official site | ₹2,177",
-          "directListed": 2177,
+          "directRaw": "Saltstayz Select - Malcha & Chankyapuri | Official site | ₹4,118",
+          "directListed": 4118,
+          "directMember": null
+        },
+        {
+          "id": "select-golf-course-road-sector-27",
+          "name": "Saltstayz Select - Golf Course Road & Sector 27",
+          "brand": "Select",
+          "city": "Gurugram",
+          "matchedName": "Saltstayz Select Sector 27 - Golf Course Road",
+          "nameMismatch": false,
+          "direct": 1845,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 2064,
+            "booking": 1828,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Booking.com",
+            "price": 1828,
+            "raw": "Booking.com | Free Wi-Fi | ₹1,828"
+          },
+          "status": "ota_lower",
+          "deviations": [
+            {
+              "source": "Booking.com",
+              "price": 1828,
+              "gapRupees": 17,
+              "gapPercent": 0.9,
+              "tracked": true,
+              "kind": "ota_lower",
+              "raw": "Booking.com | Free Wi-Fi | ₹1,828",
+              "listed": 1828,
+              "allIn": null
+            }
+          ],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | ₹2,064",
+              "listed": 2064,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | ₹1,828",
+              "listed": 1828,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Select Sector 27 - Golf Course Road | Official site | ₹1,845",
+          "directListed": 1845,
           "directMember": null
         },
         {
@@ -1485,64 +562,86 @@
           "city": "Gurugram",
           "matchedName": "Saltstayz Premier – Manesar & Sector 86",
           "nameMismatch": false,
+          "direct": 2530,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 3222,
+            "booking": 2854,
+            "ixigo": null,
+            "cleartrip": 2525
+          },
+          "others": [],
+          "lowest": {
+            "source": "Cleartrip",
+            "price": 2525,
+            "raw": "Cleartrip.com | ₹2,525"
+          },
+          "status": "ota_lower",
+          "deviations": [
+            {
+              "source": "Cleartrip",
+              "price": 2525,
+              "gapRupees": 5,
+              "gapPercent": 0.2,
+              "tracked": true,
+              "kind": "ota_lower",
+              "raw": "Cleartrip.com | ₹2,525",
+              "listed": 2525,
+              "allIn": null
+            }
+          ],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free Wi-Fi | ₹3,222",
+              "listed": 3222,
+              "allIn": null
+            },
+            "cleartrip": {
+              "raw": "Cleartrip.com | ₹2,525",
+              "listed": 2525,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Member discount available | , | ₹2,854 | Get price | Trip.com | ₹3,061",
+              "listed": 2854,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Premier – Manesar & Sector 86 | Official site | ₹2,530",
+          "directListed": 2530,
+          "directMember": null
+        },
+        {
+          "id": "golden-tulip-gurugram-manesar",
+          "name": "Golden Tulip Gurugram, Manesar (Saltstayz Partnership)",
+          "brand": "Partnership",
+          "city": "Gurugram",
+          "matchedName": "Golden Tulip, Sector 29, Gurugram",
+          "nameMismatch": false,
           "direct": null,
           "otas": {
             "makemytrip": null,
             "goibibo": null,
-            "agoda": null,
-            "booking": null,
+            "agoda": 6040,
+            "booking": 7501,
             "ixigo": null,
             "cleartrip": null
           },
           "others": [],
           "lowest": {
-            "source": "Bluepillow",
-            "price": 3712,
-            "raw": "Bluepillow.in | ₹3,712"
+            "source": "Agoda",
+            "price": 6040,
+            "raw": "Agoda | Free Wi-Fi | ₹6,040"
           },
           "status": "direct_missing",
           "deviations": [
             {
-              "source": "Bluepillow",
-              "price": 3712,
-              "gapRupees": null,
-              "gapPercent": null,
-              "tracked": false,
-              "kind": "direct_missing"
-            }
-          ],
-          "note": "Saltstayz.com price not shown on Google. OTAs are selling.",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {}
-        },
-        {
-          "id": "premier-sector-15-noida",
-          "name": "Saltstayz Premier - Sector 15 Noida",
-          "brand": "Premier",
-          "city": "Noida",
-          "matchedName": "Saltstayz Premier- Sector 15 Noida",
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": 2548,
-            "goibibo": 2689,
-            "agoda": 3566,
-            "booking": 3158,
-            "ixigo": 2563,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "MakeMyTrip",
-            "price": 2548,
-            "raw": "MakeMyTrip.com | ₹2,548"
-          },
-          "status": "direct_missing",
-          "deviations": [
-            {
-              "source": "MakeMyTrip",
-              "price": 2548,
+              "source": "Agoda",
+              "price": 6040,
               "gapRupees": null,
               "gapPercent": null,
               "tracked": true,
@@ -1553,60 +652,222 @@
           "pricesFor": null,
           "basis": "listed",
           "otaRaw": {
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹2,548",
-              "listed": 2548,
-              "allIn": null
-            },
             "booking": {
-              "raw": "Booking.com | Free cancellation until 30 Dec · Free Wi-Fi · Free breakfast | Member discount available | ₹3,158 | Get price | Agoda | Free breakfast | ₹3,566",
-              "listed": 3158,
-              "allIn": null
-            },
-            "ixigo": {
-              "raw": "ixigo | ₹2,563",
-              "listed": 2563,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹2,689",
-              "listed": 2689,
+              "raw": "Booking.com | Free Wi-Fi | Member discount available | ₹7,501 | Get price | Superior Room with Happy Hours-1+1 offer on Alcoholic Beverages, 15% Off on Laundry ",
+              "listed": 7501,
               "allIn": null
             },
             "agoda": {
-              "raw": "Agoda | ₹3,566",
-              "listed": 3566,
+              "raw": "Agoda | Free Wi-Fi | ₹6,040",
+              "listed": 6040,
               "allIn": null
             }
           }
         },
         {
-          "id": "select-malcha-chanakyapuri",
-          "name": "Saltstayz Select - Malcha & Chanakyapuri",
-          "brand": "Select",
+          "id": "premier-naraina",
+          "name": "Saltstayz Premier - Naraina, Central Delhi",
+          "brand": "Premier",
           "city": "New Delhi",
-          "matchedName": "Saltstayz Select - Malcha & Chankyapuri",
+          "matchedName": "Saltstayz Premier - Naraina, Central Delhi",
           "nameMismatch": false,
           "direct": null,
           "otas": {
-            "makemytrip": null,
-            "goibibo": 4900,
-            "agoda": null,
-            "booking": 5091,
+            "makemytrip": 3229,
+            "goibibo": 3516,
+            "agoda": 5078,
+            "booking": 4497,
             "ixigo": null,
-            "cleartrip": 5300
+            "cleartrip": 3650
           },
           "others": [],
           "lowest": {
-            "source": "Tripadvisor",
-            "price": 4490,
-            "raw": "Tripadvisor.in | ₹4,490"
+            "source": "MakeMyTrip",
+            "price": 3229,
+            "raw": "MakeMyTrip.com | ₹3,229"
           },
           "status": "direct_missing",
           "deviations": [
             {
-              "source": "Tripadvisor",
-              "price": 4490,
+              "source": "MakeMyTrip",
+              "price": 3229,
+              "gapRupees": null,
+              "gapPercent": null,
+              "tracked": true,
+              "kind": "direct_missing"
+            }
+          ],
+          "note": "Saltstayz.com price not shown on Google. OTAs are selling.",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free Wi-Fi | ₹5,078",
+              "listed": 5078,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | Member discount available | ₹4,497 | Get price | MakeMyTrip.com | ₹3,229",
+              "listed": 4497,
+              "allIn": null
+            },
+            "makemytrip": {
+              "raw": "MakeMyTrip.com | ₹3,229",
+              "listed": 3229,
+              "allIn": null
+            },
+            "goibibo": {
+              "raw": "Goibibo.com | ₹3,516",
+              "listed": 3516,
+              "allIn": null
+            },
+            "cleartrip": {
+              "raw": "Cleartrip.com | ₹3,650",
+              "listed": 3650,
+              "allIn": null
+            }
+          }
+        },
+        {
+          "id": "premier-faridabad-sarita-vihar",
+          "name": "Saltstayz Premier Faridabad Near Sarita Vihar",
+          "brand": "Premier",
+          "city": "Faridabad",
+          "matchedName": "Saltstayz Premier Faridabad Sector 28",
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 1930,
+            "booking": 2698,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Agoda",
+            "price": 1930,
+            "raw": "Agoda | Free Wi-Fi | ₹1,930"
+          },
+          "status": "direct_missing",
+          "deviations": [
+            {
+              "source": "Agoda",
+              "price": 1930,
+              "gapRupees": null,
+              "gapPercent": null,
+              "tracked": true,
+              "kind": "direct_missing"
+            }
+          ],
+          "note": "Saltstayz.com price not shown on Google. OTAs are selling.",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free Wi-Fi | ₹1,930",
+              "listed": 1930,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Member discount available | , | ₹2,698 | Get price | Yatra.com | ₹5,346",
+              "listed": 2698,
+              "allIn": null
+            }
+          }
+        },
+        {
+          "id": "premier-millenium-city-centre",
+          "name": "Saltstayz Premier Millenium City Centre",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": "Saltstayz Premier - Millenium City Centre",
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": 2578,
+            "goibibo": 2662,
+            "agoda": 2009,
+            "booking": 3114,
+            "ixigo": 2222,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Agoda",
+            "price": 2009,
+            "raw": "Agoda | ₹2,009"
+          },
+          "status": "direct_missing",
+          "deviations": [
+            {
+              "source": "Agoda",
+              "price": 2009,
+              "gapRupees": null,
+              "gapPercent": null,
+              "tracked": true,
+              "kind": "direct_missing"
+            }
+          ],
+          "note": "Saltstayz.com price not shown on Google. OTAs are selling.",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | Member discount available | ₹3,114 | Get price | Deluxe Double Room | 1 double bed · Balcony | ₹3,114",
+              "listed": 3114,
+              "allIn": null
+            },
+            "agoda": {
+              "raw": "Agoda | ₹2,009",
+              "listed": 2009,
+              "allIn": null
+            },
+            "makemytrip": {
+              "raw": "MakeMyTrip.com | ₹2,578",
+              "listed": 2578,
+              "allIn": null
+            },
+            "ixigo": {
+              "raw": "ixigo | ₹2,222",
+              "listed": 2222,
+              "allIn": null
+            },
+            "goibibo": {
+              "raw": "Goibibo.com | ₹2,662",
+              "listed": 2662,
+              "allIn": null
+            }
+          }
+        },
+        {
+          "id": "select-nehru-place",
+          "name": "Saltstayz Select - Nehru Place & New Friends Colony",
+          "brand": "Select",
+          "city": "New Delhi",
+          "matchedName": "Saltstayz Select - Nehru Place & New Friends colony",
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 3047,
+            "booking": 2698,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Yatra",
+            "price": 2334,
+            "raw": "Yatra.com | ₹2,334"
+          },
+          "status": "direct_missing",
+          "deviations": [
+            {
+              "source": "Yatra",
+              "price": 2334,
               "gapRupees": null,
               "gapPercent": null,
               "tracked": false,
@@ -1617,29 +878,24 @@
           "pricesFor": null,
           "basis": "listed",
           "otaRaw": {
-            "goibibo": {
-              "raw": "Goibibo.com | ₹4,900",
-              "listed": 4900,
+            "agoda": {
+              "raw": "Agoda | Free Wi-Fi | ₹3,047",
+              "listed": 3047,
               "allIn": null
             },
             "booking": {
-              "raw": "Booking.com | Free Wi-Fi | Member discount available | ₹5,091 | Get price | Vio.com | ₹5,187",
-              "listed": 5091,
-              "allIn": null
-            },
-            "cleartrip": {
-              "raw": "Cleartrip.com | ₹5,300",
-              "listed": 5300,
+              "raw": "Booking.com | Member discount available | ₹2,698 | Get price | Expedia.com.sg | Book with Expedia.com.sg to get these at no extra cost: Wi-Fi and parking | ₹2,5",
+              "listed": 2698,
               "allIn": null
             }
           }
         },
         {
-          "id": "autograph-connaught-place",
-          "name": "Saltstayz Autograph Connaught Place",
-          "brand": "Autograph",
-          "city": "New Delhi",
-          "matchedName": "Saltstayz Autograph Connaught Place",
+          "id": "patio-farms",
+          "name": "Patio Farms by Saltstayz",
+          "brand": "Patio",
+          "city": "Gurugram",
+          "matchedName": "Patio Farms By Saltstayz",
           "nameMismatch": false,
           "direct": null,
           "otas": {
@@ -1658,75 +914,6 @@
           "pricesFor": null,
           "basis": "listed",
           "otaRaw": {}
-        },
-        {
-          "id": "golden-tulip-gurugram-manesar",
-          "name": "Golden Tulip Gurugram, Manesar (Saltstayz Partnership)",
-          "brand": "Partnership",
-          "city": "Gurugram",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
-          "id": "patio-farms",
-          "name": "Patio Farms by Saltstayz",
-          "brand": "Patio",
-          "city": "Gurugram",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
-          "id": "pause-east-of-kailash",
-          "name": "Pause by Saltstayz - East of Kailash",
-          "brand": "Pause",
-          "city": "New Delhi",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
         },
         {
           "id": "pause-mg-road",
@@ -1775,32 +962,515 @@
           "pricesFor": null
         },
         {
-          "id": "select-nehru-place",
-          "name": "Saltstayz Select - Nehru Place & New Friends Colony",
-          "brand": "Select",
+          "id": "pause-east-of-kailash",
+          "name": "Pause by Saltstayz - East of Kailash",
+          "brand": "Pause",
           "city": "New Delhi",
-          "matchedName": null,
+          "matchedName": "Pause by Saltstayz - East of Kailash",
           "nameMismatch": false,
-          "direct": null,
+          "direct": 3266,
           "otas": {
             "makemytrip": null,
             "goibibo": null,
             "agoda": null,
-            "booking": null,
+            "booking": 3684,
             "ixigo": null,
             "cleartrip": null
           },
           "others": [],
-          "lowest": null,
-          "status": "error",
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 3266,
+            "raw": "Pause by Saltstayz - East of Kailash | Official site | ₹3,266"
+          },
+          "status": "direct_lowest",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | Member discount available | ₹3,684 | Get price | Deluxe Double Room | 1 double bed | ₹3,684",
+              "listed": 3684,
+              "allIn": null
+            }
+          },
+          "directRaw": "Pause by Saltstayz - East of Kailash | Official site | ₹3,266",
+          "directListed": 3266,
+          "directMember": null
+        },
+        {
+          "id": "autograph-advant-sector-144",
+          "name": "Saltstayz Autograph - Advant & Sector 144",
+          "brand": "Autograph",
+          "city": "Noida",
+          "matchedName": "Saltstayz Autograph- Advant & Sector 144",
+          "nameMismatch": false,
+          "direct": 2853,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 3281,
+            "booking": 2906,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 2853,
+            "raw": "Saltstayz Autograph- Advant & Sector 144 | Official site | ₹2,853"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | ₹3,281",
+              "listed": 3281,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | ₹2,906",
+              "listed": 2906,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Autograph- Advant & Sector 144 | Official site | ₹2,853",
+          "directListed": 2853,
+          "directMember": null
+        },
+        {
+          "id": "autograph-rishikesh",
+          "name": "Saltstayz Autograph - Rishikesh Near Triveni Ghat",
+          "brand": "Autograph",
+          "city": "Rishikesh",
+          "matchedName": "Saltstayz Autograph - Rishikesh",
+          "nameMismatch": false,
+          "direct": 6391,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 10389,
+            "booking": 9332,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 6391,
+            "raw": "Saltstayz Autograph - Rishikesh | Official site | ₹6,391"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | ₹9,332",
+              "listed": 9332,
+              "allIn": null
+            },
+            "agoda": {
+              "raw": "Agoda | Free Wi-Fi | ₹10,389",
+              "listed": 10389,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Autograph - Rishikesh | Official site | ₹6,391",
+          "directListed": 6391,
+          "directMember": null
+        },
+        {
+          "id": "autograph-connaught-place",
+          "name": "Saltstayz Autograph Connaught Place",
+          "brand": "Autograph",
+          "city": "New Delhi",
+          "matchedName": "Saltstayz Autograph Connaught Place",
+          "nameMismatch": false,
+          "direct": 6718,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 9613,
+            "booking": 8636,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 6718,
+            "raw": "Saltstayz Autograph Connaught Place | Official site | ₹6,718"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free Wi-Fi | ₹9,613",
+              "listed": 9613,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | Member discount available | ₹8,636 | Get price | klook | ₹9,914",
+              "listed": 8636,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Autograph Connaught Place | Official site | ₹6,718",
+          "directListed": 6718,
+          "directMember": null
+        },
+        {
+          "id": "premier-bengaluru-hebbal",
+          "name": "Saltstayz Premier - Bengaluru Hebbal Airport Road",
+          "brand": "Premier",
+          "city": "Bengaluru",
+          "matchedName": "Saltstayz Premier Bengaluru, Hebbal, Airport Road",
+          "nameMismatch": false,
+          "direct": 3508,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 4044,
+            "booking": 3582,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 3508,
+            "raw": "Saltstayz Premier Bengaluru, Hebbal, Airport Road | Official site | ₹3,508"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free breakfast | ₹4,044",
+              "listed": 4044,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Member discount available | , | ₹3,582 | Get price | Agoda | ₹4,044",
+              "listed": 3582,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Premier Bengaluru, Hebbal, Airport Road | Official site | ₹3,508",
+          "directListed": 3508,
+          "directMember": null
+        },
+        {
+          "id": "premier-cyber-hub",
+          "name": "Saltstayz Premier - Cyber Hub",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": "Saltstayz Premier - Cyber Hub",
+          "nameMismatch": false,
+          "direct": 2162,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 3376,
+            "booking": 2439,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 2162,
+            "raw": "Saltstayz Premier - Cyber Hub | Official site | ₹2,162"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free Wi-Fi | ₹3,376",
+              "listed": 3376,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | Member discount available | ₹2,439 | Get price | Trip.com | Book with Trip.com to get parking at no extra cost | ₹2,508",
+              "listed": 2439,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Premier - Cyber Hub | Official site | ₹2,162",
+          "directListed": 2162,
+          "directMember": null
+        },
+        {
+          "id": "premier-pitampura",
+          "name": "Saltstayz Premier - Pitampura",
+          "brand": "Premier",
+          "city": "New Delhi",
+          "matchedName": "Saltstayz Premier- Pitampura",
+          "nameMismatch": false,
+          "direct": 3034,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 3867,
+            "booking": 3425,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 3034,
+            "raw": "Saltstayz Premier- Pitampura | Official site | ₹3,034"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free Wi-Fi | ₹3,867",
+              "listed": 3867,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Member discount available | ₹3,425 | Get price | Trip.com | Book with Trip.com to get parking at no extra cost | ₹3,350",
+              "listed": 3425,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Premier- Pitampura | Official site | ₹3,034",
+          "directListed": 3034,
+          "directMember": null
+        },
+        {
+          "id": "premier-sector-15-noida",
+          "name": "Saltstayz Premier - Sector 15 Noida",
+          "brand": "Premier",
+          "city": "Noida",
+          "matchedName": "Saltstayz Premier- Sector 15 Noida",
+          "nameMismatch": false,
+          "direct": 3961,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 4881,
+            "booking": 4323,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 3961,
+            "raw": "Saltstayz Premier- Sector 15 Noida | Official site | ₹3,961"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi · Free breakfast | Member discount available | ₹4,323 | Get price | Deluxe Twin Room | 1 single bed · breakfast | ₹4,323",
+              "listed": 4323,
+              "allIn": null
+            },
+            "agoda": {
+              "raw": "Agoda | Free breakfast | ₹4,881",
+              "listed": 4881,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Premier- Sector 15 Noida | Official site | ₹3,961",
+          "directListed": 3961,
+          "directMember": null
+        },
+        {
+          "id": "premier-sector-50-golf-course-ext-road",
+          "name": "Saltstayz Premier - Sector 50 & Golf Course Ext Road",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": "Saltstayz Premier - Sector 50",
+          "nameMismatch": false,
+          "direct": 2117,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 2754,
+            "booking": 2203,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 2117,
+            "raw": "Saltstayz Premier - Sector 50 | Official site | ₹2,117"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free Wi-Fi | ₹2,754",
+              "listed": 2754,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | ₹2,203",
+              "listed": 2203,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Premier - Sector 50 | Official site | ₹2,117",
+          "directListed": 2117,
+          "directMember": null
+        },
+        {
+          "id": "premier-near-sector-44-corporate-hub",
+          "name": "Saltstayz Premier Near Sector 44 Corporate Hub",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": "Saltstayz Residences Sector 45",
+          "nameMismatch": false,
+          "direct": 2989,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 3808,
+            "booking": 3373,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 2989,
+            "raw": "Saltstayz Residences Sector 45 | Official site | ₹2,989"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | ₹3,808",
+              "listed": 3808,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | ₹3,373",
+              "listed": 3373,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Residences Sector 45 | Official site | ₹2,989",
+          "directListed": 2989,
+          "directMember": null
+        },
+        {
+          "id": "select-golf-course-road-sector-57",
+          "name": "Saltstayz Select - Golf Course Road & Sector 57",
+          "brand": "Select",
+          "city": "Gurugram",
+          "matchedName": "Saltstayz Select",
+          "nameMismatch": false,
+          "direct": 1754,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 2437,
+            "booking": 1828,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 1754,
+            "raw": "Saltstayz Select | Official site | ₹1,754"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free Wi-Fi | ₹2,437",
+              "listed": 2437,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | ₹1,828",
+              "listed": 1828,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Select | Official site | ₹1,754",
+          "directListed": 1754,
+          "directMember": null
         },
         {
           "id": "select-unitech-cyber-park",
           "name": "Saltstayz Select - Unitech Cyber Park",
           "brand": "Select",
+          "city": "Gurugram",
+          "matchedName": "Saltstayz Select - Unitech Cyber Park",
+          "nameMismatch": false,
+          "direct": 2071,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": 2156,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 2071,
+            "raw": "Saltstayz Select - Unitech Cyber Park | Official site | ₹2,071"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "booking": {
+              "raw": "Booking.com | Free Wi-Fi | ₹2,156",
+              "listed": 2156,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Select - Unitech Cyber Park | Official site | ₹2,071",
+          "directListed": 2071,
+          "directMember": null
+        },
+        {
+          "id": "premier-medicity",
+          "name": "Saltstayz Premier - Medicity (Near Medanta)",
+          "brand": "Premier",
           "city": "Gurugram",
           "matchedName": null,
           "nameMismatch": false,
@@ -1815,86 +1485,10 @@
           },
           "others": [],
           "lowest": null,
-          "status": "error",
+          "status": "not_on_google",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Google opened \"a results list\" instead of this hotel. Please check the search wording in config/properties.json.",
           "pricesFor": null
-        },
-        {
-          "id": "trinity-chandigarh-mohali",
-          "name": "Saltstayz Trinity - Chandigarh Mohali",
-          "brand": "Trinity",
-          "city": "Mohali",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
-          "id": "premier-noida-sector-135-expressway",
-          "name": "Saltstayz Premier Noida Sector 135 Expressway",
-          "brand": "Premier",
-          "city": "Noida",
-          "matchedName": "Saltstayz Premier— Noida Sector 135 Expressway",
-          "nameMismatch": false,
-          "direct": 1976,
-          "otas": {
-            "makemytrip": 2046,
-            "goibibo": 2128,
-            "agoda": 2578,
-            "booking": 2283,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Saltstayz.com",
-            "price": 1976,
-            "raw": "Saltstayz Premier— Noida Sector 135 Expressway | Official site | ₹1,976"
-          },
-          "status": "direct_lowest",
-          "deviations": [],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free breakfast | ₹2,578",
-              "listed": 2578,
-              "allIn": null
-            },
-            "makemytrip": {
-              "raw": "MakeMyTrip.com | ₹2,046",
-              "listed": 2046,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 30 Dec · Free Wi-Fi · Free breakfast | Member discount available | ₹2,283 | Get price | Trip.com | ₹2,367",
-              "listed": 2283,
-              "allIn": null
-            },
-            "goibibo": {
-              "raw": "Goibibo.com | ₹2,128",
-              "listed": 2128,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier— Noida Sector 135 Expressway | Official site | ₹1,976",
-          "directListed": 1976,
-          "directMember": null
         },
         {
           "id": "premier-near-golf-course-road-sector-57",
@@ -1943,10 +1537,10 @@
           "pricesFor": null
         },
         {
-          "id": "select-golf-course-road-sector-27",
-          "name": "Saltstayz Select - Golf Course Road & Sector 27",
-          "brand": "Select",
-          "city": "Gurugram",
+          "id": "premier-paschim-vihar",
+          "name": "Saltstayz Premier - Paschim Vihar",
+          "brand": "Premier",
+          "city": "New Delhi",
           "matchedName": null,
           "nameMismatch": false,
           "direct": null,
@@ -1969,24 +1563,219 @@
     },
     {
       "key": "D1",
-      "checkIn": "2026-12-31",
-      "checkOut": "2027-01-01",
-      "label": "Tomorrow check-in · Thu 31 Dec → Fri 1 Jan",
+      "checkIn": "2027-01-02",
+      "checkOut": "2027-01-03",
+      "label": "Tomorrow check-in · Sat 2 Jan → Sun 3 Jan",
       "summary": {
         "total": 33,
-        "comparable": 0,
-        "directLowest": 0,
-        "otaLower": 0,
+        "comparable": 5,
+        "directLowest": 2,
+        "otaLower": 3,
         "directMissing": 0,
-        "notOnGoogle": 3,
+        "notOnGoogle": 4,
         "unavailable": 0,
-        "errors": 30,
-        "pctDirectLowest": null,
-        "avgGapNearestOta": null,
-        "avgGapWhereDirectLowest": null,
-        "avgGapWhereOtaLowest": null
+        "errors": 24,
+        "pctDirectLowest": 40,
+        "avgGapNearestOta": 8.5,
+        "avgGapWhereDirectLowest": 8.8,
+        "avgGapWhereOtaLowest": -8.2
       },
       "rows": [
+        {
+          "id": "premier-galleria-sector-27",
+          "name": "Saltstayz Premier - Galleria Market Road & Sector 27",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": "Saltstayz Premier - Galleria Market Road & Sector 27",
+          "nameMismatch": false,
+          "direct": 2298,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 2784,
+            "booking": 3076,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [
+            {
+              "source": "Yatra",
+              "price": 2063
+            }
+          ],
+          "lowest": {
+            "source": "Yatra",
+            "price": 2063,
+            "raw": "Yatra.com | ₹2,063"
+          },
+          "status": "ota_lower",
+          "deviations": [
+            {
+              "source": "Yatra",
+              "price": 2063,
+              "gapRupees": 235,
+              "gapPercent": 10.2,
+              "tracked": false,
+              "kind": "ota_lower",
+              "raw": "Yatra.com | ₹2,063",
+              "listed": 2063,
+              "allIn": null
+            }
+          ],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free Wi-Fi | ₹2,784",
+              "listed": 2784,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Free cancellation until 2 Jan · Free Wi-Fi · 3 guests | ₹3,076",
+              "listed": 3076,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Premier - Galleria Market Road & Sector 27 | Official site | Free cancellation until 1 Jan | , | ₹2,298",
+          "directListed": 2298,
+          "directMember": null
+        },
+        {
+          "id": "premier-golf-course-extension-road",
+          "name": "Saltstayz Premier - Golf Course Extension Road",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": "Saltstayz Premier - Golf course extension road",
+          "nameMismatch": false,
+          "direct": 2117,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 2434,
+            "booking": 2156,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [
+            {
+              "source": "Yatra",
+              "price": 1931
+            }
+          ],
+          "lowest": {
+            "source": "Yatra",
+            "price": 1931,
+            "raw": "Yatra.com | ₹1,931"
+          },
+          "status": "ota_lower",
+          "deviations": [
+            {
+              "source": "Yatra",
+              "price": 1931,
+              "gapRupees": 186,
+              "gapPercent": 8.8,
+              "tracked": false,
+              "kind": "ota_lower",
+              "raw": "Yatra.com | ₹1,931",
+              "listed": 1931,
+              "allIn": null
+            }
+          ],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free cancellation until 1 Jan | ₹2,434",
+              "listed": 2434,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Free cancellation until 2 Jan · Free Wi-Fi | ₹2,156",
+              "listed": 2156,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Premier - Golf course extension road | Official site | Free cancellation until 1 Jan | , | ₹2,117",
+          "directListed": 2117,
+          "directMember": null
+        },
+        {
+          "id": "premier-golf-course-road-sector-42",
+          "name": "Saltstayz Premier - Golf Course Road & Sector 42",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": "Saltstayz Premier - Golf Course Road & Sector 42",
+          "nameMismatch": false,
+          "direct": 2344,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 2699,
+            "booking": 2390,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [
+            {
+              "source": "Yatra",
+              "price": 2213
+            },
+            {
+              "source": "Expedia",
+              "price": 2315
+            }
+          ],
+          "lowest": {
+            "source": "Yatra",
+            "price": 2213,
+            "raw": "Yatra.com | ₹2,213"
+          },
+          "status": "ota_lower",
+          "deviations": [
+            {
+              "source": "Yatra",
+              "price": 2213,
+              "gapRupees": 131,
+              "gapPercent": 5.6,
+              "tracked": false,
+              "kind": "ota_lower",
+              "raw": "Yatra.com | ₹2,213",
+              "listed": 2213,
+              "allIn": null
+            },
+            {
+              "source": "Expedia",
+              "price": 2315,
+              "gapRupees": 29,
+              "gapPercent": 1.2,
+              "tracked": false,
+              "kind": "ota_lower",
+              "raw": "Expedia.com.sg | Book with Expedia.com.sg to get these at no extra cost: Wi-Fi and parking | ₹2,315",
+              "listed": 2315,
+              "allIn": null
+            }
+          ],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free cancellation until 1 Jan · Free Wi-Fi | ₹2,699",
+              "listed": 2699,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Free cancellation until 2 Jan · Free Wi-Fi | ₹2,390",
+              "listed": 2390,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Premier - Golf Course Road & Sector 42 | Official site | Free cancellation until 1 Jan | , | ₹2,344",
+          "directListed": 2344,
+          "directMember": null
+        },
         {
           "id": "golden-tulip-gurugram-manesar",
           "name": "Golden Tulip Gurugram, Manesar (Saltstayz Partnership)",
@@ -2172,29 +1961,6 @@
           "pricesFor": null
         },
         {
-          "id": "premier-bengaluru-hebbal",
-          "name": "Saltstayz Premier - Bengaluru Hebbal Airport Road",
-          "brand": "Premier",
-          "city": "Bengaluru",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
           "id": "premier-cyber-hub",
           "name": "Saltstayz Premier - Cyber Hub",
           "brand": "Premier",
@@ -2218,146 +1984,8 @@
           "pricesFor": null
         },
         {
-          "id": "premier-galleria-sector-27",
-          "name": "Saltstayz Premier - Galleria Market Road & Sector 27",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
-          "id": "premier-golf-course-extension-road",
-          "name": "Saltstayz Premier - Golf Course Extension Road",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
-          "id": "premier-golf-course-road-sector-42",
-          "name": "Saltstayz Premier - Golf Course Road & Sector 42",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
-          "id": "premier-manesar-sector-86",
-          "name": "Saltstayz Premier - Manesar & Sector 86",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
-          "id": "premier-medicity",
-          "name": "Saltstayz Premier - Medicity (Near Medanta)",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
           "id": "premier-naraina",
           "name": "Saltstayz Premier - Naraina, Central Delhi",
-          "brand": "Premier",
-          "city": "New Delhi",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
-          "id": "premier-paschim-vihar",
-          "name": "Saltstayz Premier - Paschim Vihar",
           "brand": "Premier",
           "city": "New Delhi",
           "matchedName": null,
@@ -2540,6 +2168,29 @@
           "pricesFor": null
         },
         {
+          "id": "select-golf-course-road-sector-27",
+          "name": "Saltstayz Select - Golf Course Road & Sector 27",
+          "brand": "Select",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "pricesFor": null
+        },
+        {
           "id": "select-golf-course-road-sector-57",
           "name": "Saltstayz Select - Golf Course Road & Sector 57",
           "brand": "Select",
@@ -2678,6 +2329,115 @@
           "pricesFor": null
         },
         {
+          "id": "premier-bengaluru-hebbal",
+          "name": "Saltstayz Premier - Bengaluru Hebbal Airport Road",
+          "brand": "Premier",
+          "city": "Bengaluru",
+          "matchedName": "Saltstayz Premier Bengaluru, Hebbal, Airport Road",
+          "nameMismatch": false,
+          "direct": 2898,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 3420,
+            "booking": 3029,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 2898,
+            "raw": "Saltstayz Premier Bengaluru, Hebbal, Airport Road | Official site | Free cancellation until 1 Jan | , | ₹2,898"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free cancellation until 1 Jan · Free breakfast | ₹3,420",
+              "listed": 3420,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Member discount available | , | ₹3,029 | Get price | Agoda | Free cancellation until 1 Jan | , | ₹3,420",
+              "listed": 3029,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Premier Bengaluru, Hebbal, Airport Road | Official site | Free cancellation until 1 Jan | , | ₹2,898",
+          "directListed": 2898,
+          "directMember": null
+        },
+        {
+          "id": "premier-manesar-sector-86",
+          "name": "Saltstayz Premier - Manesar & Sector 86",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": "Saltstayz Premier – Manesar & Sector 86",
+          "nameMismatch": false,
+          "direct": 2575,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": 3288,
+            "booking": 2912,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": {
+            "source": "Saltstayz.com",
+            "price": 2575,
+            "raw": "Saltstayz Premier – Manesar & Sector 86 | Official site | Free cancellation until 1 Jan | , | ₹2,575"
+          },
+          "status": "direct_lowest",
+          "deviations": [],
+          "note": "",
+          "pricesFor": null,
+          "basis": "listed",
+          "otaRaw": {
+            "agoda": {
+              "raw": "Agoda | Free cancellation until 1 Jan · Free Wi-Fi | ₹3,288",
+              "listed": 3288,
+              "allIn": null
+            },
+            "booking": {
+              "raw": "Booking.com | Member discount available | , | ₹2,912 | Get price | Agoda | Free cancellation until 1 Jan | , | ₹3,288",
+              "listed": 2912,
+              "allIn": null
+            }
+          },
+          "directRaw": "Saltstayz Premier – Manesar & Sector 86 | Official site | Free cancellation until 1 Jan | , | ₹2,575",
+          "directListed": 2575,
+          "directMember": null
+        },
+        {
+          "id": "premier-medicity",
+          "name": "Saltstayz Premier - Medicity (Near Medanta)",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "not_on_google",
+          "deviations": [],
+          "note": "Google opened \"a results list\" instead of this hotel. Please check the search wording in config/properties.json.",
+          "pricesFor": null
+        },
+        {
           "id": "premier-near-golf-course-road-sector-57",
           "name": "Saltstayz Premier - Near Golf Course Road & Sector 57",
           "brand": "Premier",
@@ -2724,10 +2484,10 @@
           "pricesFor": null
         },
         {
-          "id": "select-golf-course-road-sector-27",
-          "name": "Saltstayz Select - Golf Course Road & Sector 27",
-          "brand": "Select",
-          "city": "Gurugram",
+          "id": "premier-paschim-vihar",
+          "name": "Saltstayz Premier - Paschim Vihar",
+          "brand": "Premier",
+          "city": "New Delhi",
           "matchedName": null,
           "nameMismatch": false,
           "direct": null,
@@ -2750,18 +2510,18 @@
     },
     {
       "key": "D2",
-      "checkIn": "2027-01-01",
-      "checkOut": "2027-01-02",
-      "label": "Day-after check-in · Fri 1 Jan → Sat 2 Jan",
+      "checkIn": "2027-01-03",
+      "checkOut": "2027-01-04",
+      "label": "Day-after check-in · Sun 3 Jan → Mon 4 Jan",
       "summary": {
         "total": 33,
         "comparable": 0,
         "directLowest": 0,
         "otaLower": 0,
         "directMissing": 0,
-        "notOnGoogle": 3,
+        "notOnGoogle": 4,
         "unavailable": 0,
-        "errors": 30,
+        "errors": 29,
         "pctDirectLowest": null,
         "avgGapNearestOta": null,
         "avgGapWhereDirectLowest": null,
@@ -3091,54 +2851,8 @@
           "pricesFor": null
         },
         {
-          "id": "premier-medicity",
-          "name": "Saltstayz Premier - Medicity (Near Medanta)",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
           "id": "premier-naraina",
           "name": "Saltstayz Premier - Naraina, Central Delhi",
-          "brand": "Premier",
-          "city": "New Delhi",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "error",
-          "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
-          "id": "premier-paschim-vihar",
-          "name": "Saltstayz Premier - Paschim Vihar",
           "brand": "Premier",
           "city": "New Delhi",
           "matchedName": null,
@@ -3321,6 +3035,29 @@
           "pricesFor": null
         },
         {
+          "id": "select-golf-course-road-sector-27",
+          "name": "Saltstayz Select - Golf Course Road & Sector 27",
+          "brand": "Select",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "pricesFor": null
+        },
+        {
           "id": "select-golf-course-road-sector-57",
           "name": "Saltstayz Select - Golf Course Road & Sector 57",
           "brand": "Select",
@@ -3459,6 +3196,29 @@
           "pricesFor": null
         },
         {
+          "id": "premier-medicity",
+          "name": "Saltstayz Premier - Medicity (Near Medanta)",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "not_on_google",
+          "deviations": [],
+          "note": "Google opened \"a results list\" instead of this hotel. Please check the search wording in config/properties.json.",
+          "pricesFor": null
+        },
+        {
           "id": "premier-near-golf-course-road-sector-57",
           "name": "Saltstayz Premier - Near Golf Course Road & Sector 57",
           "brand": "Premier",
@@ -3505,10 +3265,10 @@
           "pricesFor": null
         },
         {
-          "id": "select-golf-course-road-sector-27",
-          "name": "Saltstayz Select - Golf Course Road & Sector 27",
-          "brand": "Select",
-          "city": "Gurugram",
+          "id": "premier-paschim-vihar",
+          "name": "Saltstayz Premier - Paschim Vihar",
+          "brand": "Premier",
+          "city": "New Delhi",
           "matchedName": null,
           "nameMismatch": false,
           "direct": null,
@@ -3556,717 +3316,271 @@
   "diff": {
     "added": [
       {
-        "propertyId": "autograph-rishikesh",
-        "property": "Saltstayz Autograph - Rishikesh Near Triveni Ghat",
+        "propertyId": "premier-noida-sector-135-expressway",
+        "property": "Saltstayz Premier Noida Sector 135 Expressway",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Yatra",
-        "otaPrice": 10707,
-        "direct": 14001,
-        "gapRupees": 3294,
-        "gapPercent": 23.5,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-faridabad-sarita-vihar",
-        "property": "Saltstayz Premier Faridabad Near Sarita Vihar",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Agoda",
-        "otaPrice": 2505,
-        "direct": 2671,
-        "gapRupees": 166,
-        "gapPercent": 6.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-faridabad-sarita-vihar",
-        "property": "Saltstayz Premier Faridabad Near Sarita Vihar",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Cleartrip",
-        "otaPrice": 2566,
-        "direct": 2671,
-        "gapRupees": 105,
-        "gapPercent": 3.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-faridabad-sarita-vihar",
-        "property": "Saltstayz Premier Faridabad Near Sarita Vihar",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Goibibo",
-        "otaPrice": 2595,
-        "direct": 2671,
-        "gapRupees": 76,
-        "gapPercent": 2.8,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-naraina",
-        "property": "Saltstayz Premier - Naraina, Central Delhi",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Goibibo",
-        "otaPrice": 2808,
-        "direct": 2858,
-        "gapRupees": 50,
-        "gapPercent": 1.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-arjun-marg",
-        "property": "Saltstayz Premier - Arjun Marg & Golf Course Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Goibibo",
-        "otaPrice": 2269,
-        "direct": 2369,
-        "gapRupees": 100,
-        "gapPercent": 4.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-bengaluru-hebbal",
-        "property": "Saltstayz Premier - Bengaluru Hebbal Airport Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 3400,
-        "direct": 3422,
-        "gapRupees": 22,
-        "gapPercent": 0.6,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-golf-course-road-sector-42",
-        "property": "Saltstayz Premier - Golf Course Road & Sector 42",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2743,
-        "direct": 2853,
-        "gapRupees": 110,
-        "gapPercent": 3.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-golf-course-road-sector-42",
-        "property": "Saltstayz Premier - Golf Course Road & Sector 42",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Agoda",
-        "otaPrice": 2790,
-        "direct": 2853,
-        "gapRupees": 63,
-        "gapPercent": 2.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-golf-course-extension-road",
-        "property": "Saltstayz Premier - Golf Course Extension Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Yatra",
-        "otaPrice": 2141,
-        "direct": 2177,
-        "gapRupees": 36,
-        "gapPercent": 1.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-manesar-sector-86",
-        "property": "Saltstayz Premier - Manesar & Sector 86",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Bluepillow",
-        "otaPrice": 3712,
-        "direct": null,
-        "gapRupees": null,
-        "gapPercent": null,
-        "kind": "direct_missing"
-      }
-    ],
-    "ongoing": [
-      {
-        "propertyId": "premier-millenium-city-centre",
-        "property": "Saltstayz Premier Millenium City Centre",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Agoda",
-        "otaPrice": 2336,
-        "direct": 2888,
-        "gapRupees": 552,
-        "gapPercent": 19.1,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-millenium-city-centre",
-        "property": "Saltstayz Premier Millenium City Centre",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2602,
-        "direct": 2888,
-        "gapRupees": 286,
-        "gapPercent": 9.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-medicity",
-        "property": "Saltstayz Premier - Medicity (Near Medanta)",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 1966,
-        "direct": 2283,
-        "gapRupees": 317,
-        "gapPercent": 13.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-medicity",
-        "property": "Saltstayz Premier - Medicity (Near Medanta)",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Cleartrip",
-        "otaPrice": 2114,
-        "direct": 2283,
-        "gapRupees": 169,
-        "gapPercent": 7.4,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-faridabad-sarita-vihar",
-        "property": "Saltstayz Premier Faridabad Near Sarita Vihar",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
         "source": "Booking.com",
-        "otaPrice": 2353,
-        "direct": 2671,
-        "gapRupees": 318,
-        "gapPercent": 11.9,
+        "otaPrice": 2024,
+        "direct": 2344,
+        "gapRupees": 320,
+        "gapPercent": 13.7,
         "kind": "ota_lower"
       },
       {
-        "propertyId": "premier-faridabad-sarita-vihar",
-        "property": "Saltstayz Premier Faridabad Near Sarita Vihar",
+        "propertyId": "premier-noida-sector-135-expressway",
+        "property": "Saltstayz Premier Noida Sector 135 Expressway",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2498,
-        "direct": 2671,
-        "gapRupees": 173,
-        "gapPercent": 6.5,
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "sg.Bluepillow.com",
+        "otaPrice": 2075,
+        "direct": 2344,
+        "gapRupees": 269,
+        "gapPercent": 11.5,
         "kind": "ota_lower"
       },
       {
-        "propertyId": "autograph-advant-sector-144",
-        "property": "Saltstayz Autograph - Advant & Sector 144",
+        "propertyId": "premier-noida-sector-135-expressway",
+        "property": "Saltstayz Premier Noida Sector 135 Expressway",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2393,
-        "direct": 2661,
-        "gapRupees": 268,
-        "gapPercent": 10.1,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "autograph-advant-sector-144",
-        "property": "Saltstayz Autograph - Advant & Sector 144",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2590,
-        "direct": 2661,
-        "gapRupees": 71,
-        "gapPercent": 2.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-paschim-vihar",
-        "property": "Saltstayz Premier - Paschim Vihar",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2894,
-        "direct": 3216,
-        "gapRupees": 322,
-        "gapPercent": 10,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-paschim-vihar",
-        "property": "Saltstayz Premier - Paschim Vihar",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2936,
-        "direct": 3216,
-        "gapRupees": 280,
-        "gapPercent": 8.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-naraina",
-        "property": "Saltstayz Premier - Naraina, Central Delhi",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2575,
-        "direct": 2858,
-        "gapRupees": 283,
-        "gapPercent": 9.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-naraina",
-        "property": "Saltstayz Premier - Naraina, Central Delhi",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2781,
-        "direct": 2858,
-        "gapRupees": 77,
-        "gapPercent": 2.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "select-golf-course-road-sector-57",
-        "property": "Saltstayz Select - Golf Course Road & Sector 57",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Booking.com",
-        "otaPrice": 1506,
-        "direct": 1658,
-        "gapRupees": 152,
-        "gapPercent": 9.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "select-golf-course-road-sector-57",
-        "property": "Saltstayz Select - Golf Course Road & Sector 57",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 1554,
-        "direct": 1658,
-        "gapRupees": 104,
-        "gapPercent": 6.3,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "select-golf-course-road-sector-57",
-        "property": "Saltstayz Select - Golf Course Road & Sector 57",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 1650,
-        "direct": 1658,
-        "gapRupees": 8,
-        "gapPercent": 0.5,
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Agoda",
+        "otaPrice": 2285,
+        "direct": 2344,
+        "gapRupees": 59,
+        "gapPercent": 2.5,
         "kind": "ota_lower"
       },
       {
         "propertyId": "premier-arjun-marg",
         "property": "Saltstayz Premier - Arjun Marg & Golf Course Road",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2174,
-        "direct": 2369,
-        "gapRupees": 195,
-        "gapPercent": 8.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-arjun-marg",
-        "property": "Saltstayz Premier - Arjun Marg & Golf Course Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2174,
-        "direct": 2369,
-        "gapRupees": 195,
-        "gapPercent": 8.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-arjun-marg",
-        "property": "Saltstayz Premier - Arjun Marg & Golf Course Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
         "source": "Yatra",
-        "otaPrice": 2271,
-        "direct": 2369,
-        "gapRupees": 98,
+        "otaPrice": 2383,
+        "direct": 2485,
+        "gapRupees": 102,
         "gapPercent": 4.1,
         "kind": "ota_lower"
       },
       {
-        "propertyId": "premier-cyber-hub",
-        "property": "Saltstayz Premier - Cyber Hub",
+        "propertyId": "premier-galleria-sector-27",
+        "property": "Saltstayz Premier - Galleria Market Road & Sector 27",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2298,
-        "direct": 2500,
-        "gapRupees": 202,
-        "gapPercent": 8.1,
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Yatra",
+        "otaPrice": 2073,
+        "direct": 2162,
+        "gapRupees": 89,
+        "gapPercent": 4.1,
         "kind": "ota_lower"
       },
       {
-        "propertyId": "premier-cyber-hub",
-        "property": "Saltstayz Premier - Cyber Hub",
+        "propertyId": "premier-galleria-sector-27",
+        "property": "Saltstayz Premier - Galleria Market Road & Sector 27",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Goibibo",
-        "otaPrice": 2454,
-        "direct": 2500,
-        "gapRupees": 46,
-        "gapPercent": 1.8,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-sector-50-golf-course-ext-road",
-        "property": "Saltstayz Premier - Sector 50 & Golf Course Ext Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 1901,
-        "direct": 2066,
-        "gapRupees": 165,
-        "gapPercent": 8,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-bengaluru-hebbal",
-        "property": "Saltstayz Premier - Bengaluru Hebbal Airport Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 3262,
-        "direct": 3422,
-        "gapRupees": 160,
-        "gapPercent": 4.7,
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Expedia",
+        "otaPrice": 2075,
+        "direct": 2162,
+        "gapRupees": 87,
+        "gapPercent": 4,
         "kind": "ota_lower"
       },
       {
         "propertyId": "premier-golf-course-road-sector-42",
         "property": "Saltstayz Premier - Golf Course Road & Sector 42",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "ixigo",
+        "otaPrice": 2484,
+        "direct": 2575,
+        "gapRupees": 91,
+        "gapPercent": 3.5,
+        "kind": "ota_lower"
+      },
+      {
+        "propertyId": "premier-golf-course-road-sector-42",
+        "property": "Saltstayz Premier - Golf Course Road & Sector 42",
+        "window": "D0",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
         "source": "Cleartrip",
-        "otaPrice": 2851,
-        "direct": 2853,
-        "gapRupees": 2,
-        "gapPercent": 0.1,
+        "otaPrice": 2570,
+        "direct": 2575,
+        "gapRupees": 5,
+        "gapPercent": 0.2,
         "kind": "ota_lower"
       },
       {
-        "propertyId": "premier-galleria-sector-27",
-        "property": "Saltstayz Premier - Galleria Market Road & Sector 27",
+        "propertyId": "trinity-chandigarh-mohali",
+        "property": "Saltstayz Trinity - Chandigarh Mohali",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Yatra",
-        "otaPrice": 2183,
-        "direct": 2258,
-        "gapRupees": 75,
-        "gapPercent": 3.3,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-galleria-sector-27",
-        "property": "Saltstayz Premier - Galleria Market Road & Sector 27",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2196,
-        "direct": 2258,
-        "gapRupees": 62,
-        "gapPercent": 2.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-near-sector-44-corporate-hub",
-        "property": "Saltstayz Premier Near Sector 44 Corporate Hub",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2544,
-        "direct": 2621,
-        "gapRupees": 77,
-        "gapPercent": 2.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-near-sector-44-corporate-hub",
-        "property": "Saltstayz Premier Near Sector 44 Corporate Hub",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2551,
-        "direct": 2621,
-        "gapRupees": 70,
-        "gapPercent": 2.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-pitampura",
-        "property": "Saltstayz Premier - Pitampura",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2520,
-        "direct": 2586,
-        "gapRupees": 66,
-        "gapPercent": 2.6,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-sector-15-noida",
-        "property": "Saltstayz Premier - Sector 15 Noida",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2548,
-        "direct": null,
-        "gapRupees": null,
-        "gapPercent": null,
-        "kind": "direct_missing"
-      },
-      {
-        "propertyId": "select-malcha-chanakyapuri",
-        "property": "Saltstayz Select - Malcha & Chanakyapuri",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Tripadvisor",
-        "otaPrice": 4490,
-        "direct": null,
-        "gapRupees": null,
-        "gapPercent": null,
-        "kind": "direct_missing"
-      }
-    ],
-    "resolved": [
-      {
-        "propertyId": "premier-golf-course-road-sector-42",
-        "property": "Saltstayz Premier - Golf Course Road & Sector 42",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2285,
-        "direct": 2873,
-        "gapRupees": 588,
-        "gapPercent": 20.5,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-golf-course-road-sector-42",
-        "property": "Saltstayz Premier - Golf Course Road & Sector 42",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Goibibo",
-        "otaPrice": 2459,
-        "direct": 2873,
-        "gapRupees": 414,
-        "gapPercent": 14.4,
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Booking.com",
+        "otaPrice": 4875,
+        "direct": 5035,
+        "gapRupees": 160,
+        "gapPercent": 3.2,
         "kind": "ota_lower"
       },
       {
         "propertyId": "premier-golf-course-extension-road",
         "property": "Saltstayz Premier - Golf Course Extension Road",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 1856,
-        "direct": 2197,
-        "gapRupees": 341,
-        "gapPercent": 15.5,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-golf-course-extension-road",
-        "property": "Saltstayz Premier - Golf Course Extension Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Goibibo",
-        "otaPrice": 2183,
-        "direct": 2197,
-        "gapRupees": 14,
-        "gapPercent": 0.6,
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Yatra",
+        "otaPrice": 2199,
+        "direct": 2253,
+        "gapRupees": 54,
+        "gapPercent": 2.4,
         "kind": "ota_lower"
       },
       {
         "propertyId": "select-malcha-chanakyapuri",
         "property": "Saltstayz Select - Malcha & Chanakyapuri",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Yatra",
-        "otaPrice": 3454,
-        "direct": 4087,
-        "gapRupees": 633,
-        "gapPercent": 15.5,
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Trip.com",
+        "otaPrice": 4054,
+        "direct": 4118,
+        "gapRupees": 64,
+        "gapPercent": 1.6,
         "kind": "ota_lower"
       },
       {
-        "propertyId": "select-malcha-chanakyapuri",
-        "property": "Saltstayz Select - Malcha & Chanakyapuri",
+        "propertyId": "select-golf-course-road-sector-27",
+        "property": "Saltstayz Select - Golf Course Road & Sector 27",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 3754,
-        "direct": 4087,
-        "gapRupees": 333,
-        "gapPercent": 8.1,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-millenium-city-centre",
-        "property": "Saltstayz Premier Millenium City Centre",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Bluepillow",
-        "otaPrice": 2350,
-        "direct": 2691,
-        "gapRupees": 341,
-        "gapPercent": 12.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-cyber-hub",
-        "property": "Saltstayz Premier - Cyber Hub",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2272,
-        "direct": 2384,
-        "gapRupees": 112,
-        "gapPercent": 4.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-sector-50-golf-course-ext-road",
-        "property": "Saltstayz Premier - Sector 50 & Golf Course Ext Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 1907,
-        "direct": 2092,
-        "gapRupees": 185,
-        "gapPercent": 8.8,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-sector-50-golf-course-ext-road",
-        "property": "Saltstayz Premier - Sector 50 & Golf Course Ext Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Yatra",
-        "otaPrice": 2046,
-        "direct": 2092,
-        "gapRupees": 46,
-        "gapPercent": 2.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-sector-15-noida",
-        "property": "Saltstayz Premier - Sector 15 Noida",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2563,
-        "direct": 2794,
-        "gapRupees": 231,
-        "gapPercent": 8.3,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-sector-15-noida",
-        "property": "Saltstayz Premier - Sector 15 Noida",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Goibibo",
-        "otaPrice": 2718,
-        "direct": 2794,
-        "gapRupees": 76,
-        "gapPercent": 2.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "autograph-connaught-place",
-        "property": "Saltstayz Autograph Connaught Place",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 6379,
-        "direct": 6738,
-        "gapRupees": 359,
-        "gapPercent": 5.3,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "autograph-connaught-place",
-        "property": "Saltstayz Autograph Connaught Place",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 6564,
-        "direct": 6738,
-        "gapRupees": 174,
-        "gapPercent": 2.6,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "autograph-connaught-place",
-        "property": "Saltstayz Autograph Connaught Place",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Goibibo",
-        "otaPrice": 6615,
-        "direct": 6738,
-        "gapRupees": 123,
-        "gapPercent": 1.8,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "autograph-rishikesh",
-        "property": "Saltstayz Autograph - Rishikesh Near Triveni Ghat",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 12144,
-        "direct": 12744,
-        "gapRupees": 600,
-        "gapPercent": 4.7,
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Booking.com",
+        "otaPrice": 1828,
+        "direct": 1845,
+        "gapRupees": 17,
+        "gapPercent": 0.9,
         "kind": "ota_lower"
       },
       {
         "propertyId": "premier-manesar-sector-86",
         "property": "Saltstayz Premier - Manesar & Sector 86",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 3283,
-        "direct": 3367,
-        "gapRupees": 84,
-        "gapPercent": 2.5,
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Cleartrip",
+        "otaPrice": 2525,
+        "direct": 2530,
+        "gapRupees": 5,
+        "gapPercent": 0.2,
         "kind": "ota_lower"
+      },
+      {
+        "propertyId": "golden-tulip-gurugram-manesar",
+        "property": "Golden Tulip Gurugram, Manesar (Saltstayz Partnership)",
+        "window": "D0",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Agoda",
+        "otaPrice": 6040,
+        "direct": null,
+        "gapRupees": null,
+        "gapPercent": null,
+        "kind": "direct_missing"
+      },
+      {
+        "propertyId": "premier-naraina",
+        "property": "Saltstayz Premier - Naraina, Central Delhi",
+        "window": "D0",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "MakeMyTrip",
+        "otaPrice": 3229,
+        "direct": null,
+        "gapRupees": null,
+        "gapPercent": null,
+        "kind": "direct_missing"
+      },
+      {
+        "propertyId": "premier-faridabad-sarita-vihar",
+        "property": "Saltstayz Premier Faridabad Near Sarita Vihar",
+        "window": "D0",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Agoda",
+        "otaPrice": 1930,
+        "direct": null,
+        "gapRupees": null,
+        "gapPercent": null,
+        "kind": "direct_missing"
+      },
+      {
+        "propertyId": "premier-millenium-city-centre",
+        "property": "Saltstayz Premier Millenium City Centre",
+        "window": "D0",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Agoda",
+        "otaPrice": 2009,
+        "direct": null,
+        "gapRupees": null,
+        "gapPercent": null,
+        "kind": "direct_missing"
       },
       {
         "propertyId": "select-nehru-place",
         "property": "Saltstayz Select - Nehru Place & New Friends Colony",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
         "source": "Yatra",
-        "otaPrice": 2715,
-        "direct": 2782,
-        "gapRupees": 67,
-        "gapPercent": 2.4,
+        "otaPrice": 2334,
+        "direct": null,
+        "gapRupees": null,
+        "gapPercent": null,
+        "kind": "direct_missing"
+      },
+      {
+        "propertyId": "premier-galleria-sector-27",
+        "property": "Saltstayz Premier - Galleria Market Road & Sector 27",
+        "window": "D1",
+        "windowLabel": "Tomorrow check-in · Sat 2 Jan → Sun 3 Jan",
+        "source": "Yatra",
+        "otaPrice": 2063,
+        "direct": 2298,
+        "gapRupees": 235,
+        "gapPercent": 10.2,
+        "kind": "ota_lower"
+      },
+      {
+        "propertyId": "premier-golf-course-extension-road",
+        "property": "Saltstayz Premier - Golf Course Extension Road",
+        "window": "D1",
+        "windowLabel": "Tomorrow check-in · Sat 2 Jan → Sun 3 Jan",
+        "source": "Yatra",
+        "otaPrice": 1931,
+        "direct": 2117,
+        "gapRupees": 186,
+        "gapPercent": 8.8,
+        "kind": "ota_lower"
+      },
+      {
+        "propertyId": "premier-golf-course-road-sector-42",
+        "property": "Saltstayz Premier - Golf Course Road & Sector 42",
+        "window": "D1",
+        "windowLabel": "Tomorrow check-in · Sat 2 Jan → Sun 3 Jan",
+        "source": "Yatra",
+        "otaPrice": 2213,
+        "direct": 2344,
+        "gapRupees": 131,
+        "gapPercent": 5.6,
+        "kind": "ota_lower"
+      },
+      {
+        "propertyId": "premier-golf-course-road-sector-42",
+        "property": "Saltstayz Premier - Golf Course Road & Sector 42",
+        "window": "D1",
+        "windowLabel": "Tomorrow check-in · Sat 2 Jan → Sun 3 Jan",
+        "source": "Expedia",
+        "otaPrice": 2315,
+        "direct": 2344,
+        "gapRupees": 29,
+        "gapPercent": 1.2,
         "kind": "ota_lower"
       }
-    ]
+    ],
+    "ongoing": [],
+    "resolved": []
   }
 }
