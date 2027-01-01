@@ -1,11 +1,11 @@
 {
-  "id": "2027-01-01_0710",
-  "stamp": "01 Jan 2027, 07:10 am IST",
-  "generatedAt": "2027-01-01T01:40:56.501Z",
+  "id": "2027-01-01_0919",
+  "stamp": "01 Jan 2027, 09:19 am IST",
+  "generatedAt": "2027-01-01T03:49:52.400Z",
   "provider": "browser",
   "adults": 2,
   "scheduled": "office Mac (Himanshus-MacBook-Air-2.local)",
-  "indianOtasVisible": false,
+  "indianOtasVisible": null,
   "windows": [
     {
       "key": "D0",
@@ -14,457 +14,19 @@
       "label": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
       "summary": {
         "total": 33,
-        "comparable": 16,
-        "directLowest": 11,
-        "otaLower": 5,
-        "directMissing": 2,
-        "notOnGoogle": 1,
+        "comparable": 0,
+        "directLowest": 0,
+        "otaLower": 0,
+        "directMissing": 0,
+        "notOnGoogle": 0,
         "unavailable": 0,
-        "errors": 14,
-        "pctDirectLowest": 69,
-        "avgGapNearestOta": 8.9,
-        "avgGapWhereDirectLowest": 9.2,
-        "avgGapWhereOtaLowest": -9.2
+        "errors": 33,
+        "pctDirectLowest": null,
+        "avgGapNearestOta": null,
+        "avgGapWhereDirectLowest": null,
+        "avgGapWhereOtaLowest": null
       },
       "rows": [
-        {
-          "id": "premier-arjun-marg",
-          "name": "Saltstayz Premier - Arjun Marg & Golf Course Road",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Premier - Arjun Marg",
-          "nameMismatch": false,
-          "direct": 2535,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 2916,
-            "booking": 2583,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [
-            {
-              "source": "Yatra",
-              "price": 2187
-            }
-          ],
-          "lowest": {
-            "source": "Yatra",
-            "price": 2187,
-            "raw": "Yatra.com | ₹2,187"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "Yatra",
-              "price": 2187,
-              "gapRupees": 348,
-              "gapPercent": 13.7,
-              "tracked": false,
-              "kind": "ota_lower",
-              "raw": "Yatra.com | ₹2,187",
-              "listed": 2187,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹2,916",
-              "listed": 2916,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan | ₹2,583",
-              "listed": 2583,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Arjun Marg | Official site | ₹2,535",
-          "directListed": 2535,
-          "directMember": null
-        },
-        {
-          "id": "premier-galleria-sector-27",
-          "name": "Saltstayz Premier - Galleria Market Road & Sector 27",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Premier - Galleria Market Road & Sector 27",
-          "nameMismatch": false,
-          "direct": 2424,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 3081,
-            "booking": 3247,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [
-            {
-              "source": "Yatra",
-              "price": 2096
-            },
-            {
-              "source": "Wego.com",
-              "price": 2344
-            }
-          ],
-          "lowest": {
-            "source": "Yatra",
-            "price": 2096,
-            "raw": "Yatra.com | ₹2,096"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "Yatra",
-              "price": 2096,
-              "gapRupees": 328,
-              "gapPercent": 13.5,
-              "tracked": false,
-              "kind": "ota_lower",
-              "raw": "Yatra.com | ₹2,096",
-              "listed": 2096,
-              "allIn": null
-            },
-            {
-              "source": "Wego.com",
-              "price": 2344,
-              "gapRupees": 80,
-              "gapPercent": 3.3,
-              "tracked": false,
-              "kind": "ota_lower",
-              "raw": "Wego.com | ₹2,344",
-              "listed": 2344,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹3,081",
-              "listed": 3081,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan | , | · 3 guests | , | ₹3,247",
-              "listed": 3247,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Galleria Market Road & Sector 27 | Official site | ₹2,424",
-          "directListed": 2424,
-          "directMember": null
-        },
-        {
-          "id": "premier-golf-course-extension-road",
-          "name": "Saltstayz Premier - Golf Course Extension Road",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Premier - Golf course extension road",
-          "nameMismatch": false,
-          "direct": 2651,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 3052,
-            "booking": 2703,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [
-            {
-              "source": "Yatra",
-              "price": 2328
-            }
-          ],
-          "lowest": {
-            "source": "Yatra",
-            "price": 2328,
-            "raw": "Yatra.com | ₹2,328"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "Yatra",
-              "price": 2328,
-              "gapRupees": 323,
-              "gapPercent": 12.2,
-              "tracked": false,
-              "kind": "ota_lower",
-              "raw": "Yatra.com | ₹2,328",
-              "listed": 2328,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan · Free Wi-Fi | ₹2,703",
-              "listed": 2703,
-              "allIn": null
-            },
-            "agoda": {
-              "raw": "Agoda | ₹3,052",
-              "listed": 3052,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Golf course extension road | Official site | ₹2,651",
-          "directListed": 2651,
-          "directMember": null
-        },
-        {
-          "id": "autograph-rishikesh",
-          "name": "Saltstayz Autograph - Rishikesh Near Triveni Ghat",
-          "brand": "Autograph",
-          "city": "Rishikesh",
-          "matchedName": "Saltstayz Autograph - Rishikesh",
-          "nameMismatch": false,
-          "direct": 10835,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 12744,
-            "booking": 11448,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [
-            {
-              "source": "sg.Bluepillow.com",
-              "price": 10316
-            },
-            {
-              "source": "Yatra",
-              "price": 10483
-            },
-            {
-              "source": "Wego.com",
-              "price": 10528
-            }
-          ],
-          "lowest": {
-            "source": "sg.Bluepillow.com",
-            "price": 10316,
-            "raw": "sg.Bluepillow.com | ₹10,316"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "sg.Bluepillow.com",
-              "price": 10316,
-              "gapRupees": 519,
-              "gapPercent": 4.8,
-              "tracked": false,
-              "kind": "ota_lower",
-              "raw": "sg.Bluepillow.com | ₹10,316",
-              "listed": 10316,
-              "allIn": null
-            },
-            {
-              "source": "Yatra",
-              "price": 10483,
-              "gapRupees": 352,
-              "gapPercent": 3.2,
-              "tracked": false,
-              "kind": "ota_lower",
-              "raw": "Yatra.com | ₹10,483",
-              "listed": 10483,
-              "allIn": null
-            },
-            {
-              "source": "Wego.com",
-              "price": 10528,
-              "gapRupees": 307,
-              "gapPercent": 2.8,
-              "tracked": false,
-              "kind": "ota_lower",
-              "raw": "Wego.com | ₹10,528",
-              "listed": 10528,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹12,744",
-              "listed": 12744,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free Wi-Fi | ₹11,448",
-              "listed": 11448,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Autograph - Rishikesh | Official site | ₹10,835",
-          "directListed": 10835,
-          "directMember": null
-        },
-        {
-          "id": "select-unitech-cyber-park",
-          "name": "Saltstayz Select - Unitech Cyber Park",
-          "brand": "Select",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Select - Unitech Cyber Park",
-          "nameMismatch": false,
-          "direct": 2298,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": 2396,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [
-            {
-              "source": "Expedia",
-              "price": 2251
-            }
-          ],
-          "lowest": {
-            "source": "Expedia",
-            "price": 2251,
-            "raw": "Expedia.com.sg | Book with Expedia.com.sg to get these at no extra cost: Wi-Fi and parking | ₹2,251"
-          },
-          "status": "ota_lower",
-          "deviations": [
-            {
-              "source": "Expedia",
-              "price": 2251,
-              "gapRupees": 47,
-              "gapPercent": 2,
-              "tracked": false,
-              "kind": "ota_lower",
-              "raw": "Expedia.com.sg | Book with Expedia.com.sg to get these at no extra cost: Wi-Fi and parking | ₹2,251",
-              "listed": 2251,
-              "allIn": null
-            }
-          ],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan · Free Wi-Fi | ₹2,396",
-              "listed": 2396,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Select - Unitech Cyber Park | Official site | ₹2,298",
-          "directListed": 2298,
-          "directMember": null
-        },
-        {
-          "id": "premier-faridabad-sarita-vihar",
-          "name": "Saltstayz Premier Faridabad Near Sarita Vihar",
-          "brand": "Premier",
-          "city": "Faridabad",
-          "matchedName": "Saltstayz Premier Faridabad Sector 28",
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 2768,
-            "booking": 3454,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Agoda",
-            "price": 2768,
-            "raw": "Agoda | Free Wi-Fi | ₹2,768"
-          },
-          "status": "direct_missing",
-          "deviations": [
-            {
-              "source": "Agoda",
-              "price": 2768,
-              "gapRupees": null,
-              "gapPercent": null,
-              "tracked": true,
-              "kind": "direct_missing"
-            }
-          ],
-          "note": "Saltstayz.com price not shown on Google. OTAs are selling.",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹2,768",
-              "listed": 2768,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Member discount available | , | ₹3,454 | Get price | Yatra.com | ₹5,870",
-              "listed": 3454,
-              "allIn": null
-            }
-          }
-        },
-        {
-          "id": "select-nehru-place",
-          "name": "Saltstayz Select - Nehru Place & New Friends Colony",
-          "brand": "Select",
-          "city": "New Delhi",
-          "matchedName": "Saltstayz Select - Nehru Place & New Friends colony",
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 3288,
-            "booking": 2912,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Yatra",
-            "price": 2267,
-            "raw": "Yatra.com | ₹2,267"
-          },
-          "status": "direct_missing",
-          "deviations": [
-            {
-              "source": "Yatra",
-              "price": 2267,
-              "gapRupees": null,
-              "gapPercent": null,
-              "tracked": false,
-              "kind": "direct_missing"
-            }
-          ],
-          "note": "Saltstayz.com price not shown on Google. OTAs are selling.",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan | Member discount available | ₹2,912 | Get price | Standard King Room | 1 king-size bed · Free cancellation until 1 ",
-              "listed": 2912,
-              "allIn": null
-            },
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹3,288",
-              "listed": 3288,
-              "allIn": null
-            }
-          }
-        },
         {
           "id": "golden-tulip-gurugram-manesar",
           "name": "Golden Tulip Gurugram, Manesar (Saltstayz Partnership)",
@@ -485,7 +47,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI7cmm3cSMuKxuGg0vZy8xMWY1ZDNuc3oyEAE/prices?q=Golden+Tulip+Gurugram+Manesar&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI7cmm3cSMuKxuGg0vZy8xMWY1ZDNuc3oyEAE/prices?q=Golden+Tulip+Gurugram+Manesar&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -508,7 +70,30 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Patio+Farms+by+Saltstayz&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Patio+Farms+by+Saltstayz&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "pause-east-of-kailash",
+          "name": "Pause by Saltstayz - East of Kailash",
+          "brand": "Pause",
+          "city": "New Delhi",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI0JrU34Pfz5M6Gg0vZy8xMXp5czIxMDhqEAE/prices?q=Pause+by+Saltstayz+East+of+Kailash+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI0JrU34Pfz5M6Gg0vZy8xMXp5czIxMDhqEAE/prices?q=Pause+by+Saltstayz+East+of+Kailash+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -531,7 +116,237 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Pause+by+Saltstayz+MG+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Pause+by+Saltstayz+MG+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "autograph-advant-sector-144",
+          "name": "Saltstayz Autograph - Advant & Sector 144",
+          "brand": "Autograph",
+          "city": "Noida",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChoI44G5qNKl7bfSARoNL2cvMTF4a2xicV9tdxAB/prices?q=Saltstayz+Autograph+Advant+Sector+144+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChoI44G5qNKl7bfSARoNL2cvMTF4a2xicV9tdxAB/prices?q=Saltstayz+Autograph+Advant+Sector+144+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "autograph-rishikesh",
+          "name": "Saltstayz Autograph - Rishikesh Near Triveni Ghat",
+          "brand": "Autograph",
+          "city": "Rishikesh",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChoIyt-J-OHVyJzoARoNL2cvMTF6MTJmMmtiehAB/prices?q=Saltstayz+Autograph+Rishikesh+Triveni+Ghat&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChoIyt-J-OHVyJzoARoNL2cvMTF6MTJmMmtiehAB/prices?q=Saltstayz+Autograph+Rishikesh+Triveni+Ghat&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "autograph-connaught-place",
+          "name": "Saltstayz Autograph Connaught Place",
+          "brand": "Autograph",
+          "city": "New Delhi",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI6ovtnpPO_cgwGg0vZy8xMXg2dnBrY3RrEAE/prices?q=Saltstayz+Autograph+Connaught+Place+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI6ovtnpPO_cgwGg0vZy8xMXg2dnBrY3RrEAE/prices?q=Saltstayz+Autograph+Connaught+Place+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-arjun-marg",
+          "name": "Saltstayz Premier - Arjun Marg & Golf Course Road",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIucmiyeuhuOxvGg0vZy8xMW1ja3BrNmxoEAE/prices?q=Saltstayz+Premier+Arjun+Marg+Golf+Course+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIucmiyeuhuOxvGg0vZy8xMW1ja3BrNmxoEAE/prices?q=Saltstayz+Premier+Arjun+Marg+Golf+Course+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-bengaluru-hebbal",
+          "name": "Saltstayz Premier - Bengaluru Hebbal Airport Road",
+          "brand": "Premier",
+          "city": "Bengaluru",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI7L6Yo9K4_bFxGg0vZy8xMXpidHp4OHg4EAE/prices?q=Saltstayz+Premier+Hebbal+Airport+Road+Bengaluru&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI7L6Yo9K4_bFxGg0vZy8xMXpidHp4OHg4EAE/prices?q=Saltstayz+Premier+Hebbal+Airport+Road+Bengaluru&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-cyber-hub",
+          "name": "Saltstayz Premier - Cyber Hub",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI1Yi8tqHt8LhsGg0vZy8xMXRrYmt4YnN0EAE/prices?q=Saltstayz+Premier+Cyber+Hub+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI1Yi8tqHt8LhsGg0vZy8xMXRrYmt4YnN0EAE/prices?q=Saltstayz+Premier+Cyber+Hub+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-galleria-sector-27",
+          "name": "Saltstayz Premier - Galleria Market Road & Sector 27",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIn_e7zcDz6MwWGg0vZy8xMXZ6N2Z3c2pxEAE/prices?q=Saltstayz+Premier+Galleria+Market+Road+Sector+27+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIn_e7zcDz6MwWGg0vZy8xMXZ6N2Z3c2pxEAE/prices?q=Saltstayz+Premier+Galleria+Market+Road+Sector+27+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-golf-course-extension-road",
+          "name": "Saltstayz Premier - Golf Course Extension Road",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIzJer6fr3l7plGg0vZy8xMXYzbnNtd3dzEAE/prices?q=Saltstayz+Premier+Golf+Course+Extension+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIzJer6fr3l7plGg0vZy8xMXYzbnNtd3dzEAE/prices?q=Saltstayz+Premier+Golf+Course+Extension+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-golf-course-road-sector-42",
+          "name": "Saltstayz Premier - Golf Course Road & Sector 42",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Golf+Course+Road+Sector+42+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Golf+Course+Road+Sector+42+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-manesar-sector-86",
+          "name": "Saltstayz Premier - Manesar & Sector 86",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Manesar+Sector+86+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Manesar+Sector+86+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -554,7 +369,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Medicity+Medanta+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Medicity+Medanta+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -577,7 +392,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIx42vtsvRodJwGg0vZy8xMXgxNjM5MzVwEAE/prices?q=Saltstayz+Premier+Naraina+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIx42vtsvRodJwGg0vZy8xMXgxNjM5MzVwEAE/prices?q=Saltstayz+Premier+Naraina+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -600,7 +415,30 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI27_Hjrr--6wBGg0vZy8xMXZzenlyOGN2EAE/prices?q=Saltstayz+Premier+Sector+57+Golf+Course+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI27_Hjrr--6wBGg0vZy8xMXZzenlyOGN2EAE/prices?q=Saltstayz+Premier+Sector+57+Golf+Course+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-noida-sector-18-metro",
+          "name": "Saltstayz Premier - Noida, Near Sector 18 Metro",
+          "brand": "Premier",
+          "city": "Noida",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Sector+26+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Sector+26+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -623,7 +461,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Paschim+Vihar+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Paschim+Vihar+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -646,7 +484,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Pitampura+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Pitampura+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -669,7 +507,53 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIwb7Ug6r6saZ8Gg0vZy8xMXpjdHE3YnNuEAE/prices?q=Saltstayz+Premier+Sector+15+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIwb7Ug6r6saZ8Gg0vZy8xMXpjdHE3YnNuEAE/prices?q=Saltstayz+Premier+Sector+15+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-sector-50-golf-course-ext-road",
+          "name": "Saltstayz Premier - Sector 50 & Golf Course Ext Road",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChoIuefjk_P9wI2XARoNL2cvMTF4a2R5cGQzYhAB/prices?q=Saltstayz+Premier+Sector+50+Golf+Course+Extension+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChoIuefjk_P9wI2XARoNL2cvMTF4a2R5cGQzYhAB/prices?q=Saltstayz+Premier+Sector+50+Golf+Course+Extension+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-faridabad-sarita-vihar",
+          "name": "Saltstayz Premier Faridabad Near Sarita Vihar",
+          "brand": "Premier",
+          "city": "Faridabad",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI1MTjuuOAwvp3Gg0vZy8xMXo4MTB6cGh0EAE/prices?q=Saltstayz+Premier+Faridabad+Sarita+Vihar&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI1MTjuuOAwvp3Gg0vZy8xMXo4MTB6cGh0EAE/prices?q=Saltstayz+Premier+Faridabad+Sarita+Vihar&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -692,7 +576,53 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIyfnV8rT2-e4_Gg0vZy8xMXo2MWhscTRtEAE/prices?q=Saltstayz+Premier+Millennium+City+Centre+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIyfnV8rT2-e4_Gg0vZy8xMXo2MWhscTRtEAE/prices?q=Saltstayz+Premier+Millennium+City+Centre+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-near-sector-44-corporate-hub",
+          "name": "Saltstayz Premier Near Sector 44 Corporate Hub",
+          "brand": "Premier",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Residences+Sector+45+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Residences+Sector+45+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-noida-sector-135-expressway",
+          "name": "Saltstayz Premier Noida Sector 135 Expressway",
+          "brand": "Premier",
+          "city": "Noida",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChoIoPvx1IfRwarAARoNL2cvMTF6eXMxeWRsaBAB/prices?q=Saltstayz+Premier+Noida+Sector+135+Expressway&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChoIoPvx1IfRwarAARoNL2cvMTF6eXMxeWRsaBAB/prices?q=Saltstayz+Premier+Noida+Sector+135+Expressway&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -715,7 +645,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Select+Golf+Course+Road+Sector+27+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Select+Golf+Course+Road+Sector+27+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -738,7 +668,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Select+Sushant+Lok+Sector+57+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Select+Sushant+Lok+Sector+57+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -761,7 +691,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIqfqK5KvP6PU-Gg0vZy8xMXZxcHF2cl92EAE/prices?q=Saltstayz+Select+Malcha+Chankyapuri&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIqfqK5KvP6PU-Gg0vZy8xMXZxcHF2cl92EAE/prices?q=Saltstayz+Select+Malcha+Chankyapuri&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -784,487 +714,14 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Sector+46+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Sector+46+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
-          "id": "pause-east-of-kailash",
-          "name": "Pause by Saltstayz - East of Kailash",
-          "brand": "Pause",
+          "id": "select-nehru-place",
+          "name": "Saltstayz Select - Nehru Place & New Friends Colony",
+          "brand": "Select",
           "city": "New Delhi",
-          "matchedName": "Pause by Saltstayz - East of Kailash",
-          "nameMismatch": false,
-          "direct": 4082,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 5201,
-            "booking": 4607,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Saltstayz.com",
-            "price": 4082,
-            "raw": "Pause by Saltstayz - East of Kailash | Official site | ₹4,082"
-          },
-          "status": "direct_lowest",
-          "deviations": [],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan · Free Wi-Fi · Free breakfast | Member discount available | ₹4,607 | Get price | Deluxe Double Room | 1 double bed ·",
-              "listed": 4607,
-              "allIn": null
-            },
-            "agoda": {
-              "raw": "Agoda | Free breakfast | ₹5,201",
-              "listed": 5201,
-              "allIn": null
-            }
-          },
-          "directRaw": "Pause by Saltstayz - East of Kailash | Official site | ₹4,082",
-          "directListed": 4082,
-          "directMember": null
-        },
-        {
-          "id": "autograph-advant-sector-144",
-          "name": "Saltstayz Autograph - Advant & Sector 144",
-          "brand": "Autograph",
-          "city": "Noida",
-          "matchedName": "Saltstayz Autograph- Advant & Sector 144",
-          "nameMismatch": false,
-          "direct": 2898,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 3340,
-            "booking": 2958,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Saltstayz.com",
-            "price": 2898,
-            "raw": "Saltstayz Autograph- Advant & Sector 144 | Official site | ₹2,898"
-          },
-          "status": "direct_lowest",
-          "deviations": [],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | ₹3,340",
-              "listed": 3340,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan · Free Wi-Fi | ₹2,958",
-              "listed": 2958,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Autograph- Advant & Sector 144 | Official site | ₹2,898",
-          "directListed": 2898,
-          "directMember": null
-        },
-        {
-          "id": "autograph-connaught-place",
-          "name": "Saltstayz Autograph Connaught Place",
-          "brand": "Autograph",
-          "city": "New Delhi",
-          "matchedName": "Saltstayz Autograph Connaught Place",
-          "nameMismatch": false,
-          "direct": 6476,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 9277,
-            "booking": 8333,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Saltstayz.com",
-            "price": 6476,
-            "raw": "Saltstayz Autograph Connaught Place | Official site | ₹6,476"
-          },
-          "status": "direct_lowest",
-          "deviations": [],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | ₹9,277",
-              "listed": 9277,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free Wi-Fi | Member discount available | ₹8,333 | Get price | Booking.com | Free Wi-Fi | Member discount available | ₹8,333 | Get price | Trip.com",
-              "listed": 8333,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Autograph Connaught Place | Official site | ₹6,476",
-          "directListed": 6476,
-          "directMember": null
-        },
-        {
-          "id": "premier-bengaluru-hebbal",
-          "name": "Saltstayz Premier - Bengaluru Hebbal Airport Road",
-          "brand": "Premier",
-          "city": "Bengaluru",
-          "matchedName": "Saltstayz Premier Bengaluru, Hebbal, Airport Road",
-          "nameMismatch": false,
-          "direct": 3498,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 4067,
-            "booking": 3602,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Saltstayz.com",
-            "price": 3498,
-            "raw": "Saltstayz Premier Bengaluru, Hebbal, Airport Road | Official site | ₹3,498"
-          },
-          "status": "direct_lowest",
-          "deviations": [],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan · Free Wi-Fi · Free breakfast | Member discount available | ₹3,602 | Get price | Deluxe Double Room | 1 double bed ·",
-              "listed": 3602,
-              "allIn": null
-            },
-            "agoda": {
-              "raw": "Agoda | Free breakfast | ₹4,067",
-              "listed": 4067,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier Bengaluru, Hebbal, Airport Road | Official site | ₹3,498",
-          "directListed": 3498,
-          "directMember": null
-        },
-        {
-          "id": "premier-cyber-hub",
-          "name": "Saltstayz Premier - Cyber Hub",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Premier - Cyber Hub",
-          "nameMismatch": false,
-          "direct": 2369,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 3472,
-            "booking": 2675,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Saltstayz.com",
-            "price": 2369,
-            "raw": "Saltstayz Premier - Cyber Hub | Official site | ₹2,369"
-          },
-          "status": "direct_lowest",
-          "deviations": [],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan · Free Wi-Fi | Member discount available | ₹2,675 | Get price | Deluxe Room with City View | 1 double bed · Free can",
-              "listed": 2675,
-              "allIn": null
-            },
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹3,472",
-              "listed": 3472,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Cyber Hub | Official site | ₹2,369",
-          "directListed": 2369,
-          "directMember": null
-        },
-        {
-          "id": "premier-golf-course-road-sector-42",
-          "name": "Saltstayz Premier - Golf Course Road & Sector 42",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Premier - Golf Course Road & Sector 42",
-          "nameMismatch": false,
-          "direct": 3110,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 3587,
-            "booking": 3177,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Saltstayz.com",
-            "price": 3110,
-            "raw": "Saltstayz Premier - Golf Course Road & Sector 42 | Official site | ₹3,110"
-          },
-          "status": "direct_lowest",
-          "deviations": [],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹3,587",
-              "listed": 3587,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan · Free Wi-Fi | ₹3,177",
-              "listed": 3177,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Golf Course Road & Sector 42 | Official site | ₹3,110",
-          "directListed": 3110,
-          "directMember": null
-        },
-        {
-          "id": "premier-manesar-sector-86",
-          "name": "Saltstayz Premier - Manesar & Sector 86",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Premier – Manesar & Sector 86",
-          "nameMismatch": false,
-          "direct": 2787,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 3554,
-            "booking": 3148,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Saltstayz.com",
-            "price": 2787,
-            "raw": "Saltstayz Premier – Manesar & Sector 86 | Official site | ₹2,787"
-          },
-          "status": "direct_lowest",
-          "deviations": [],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹3,554",
-              "listed": 3554,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Member discount available | , | ₹3,148 | Get price | Yatra.com | ₹8,914",
-              "listed": 3148,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier – Manesar & Sector 86 | Official site | ₹2,787",
-          "directListed": 2787,
-          "directMember": null
-        },
-        {
-          "id": "premier-sector-50-golf-course-ext-road",
-          "name": "Saltstayz Premier - Sector 50 & Golf Course Ext Road",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Premier - Sector 50",
-          "nameMismatch": false,
-          "direct": 2293,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 2988,
-            "booking": 2390,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Saltstayz.com",
-            "price": 2293,
-            "raw": "Saltstayz Premier - Sector 50 | Official site | ₹2,293"
-          },
-          "status": "direct_lowest",
-          "deviations": [],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | Free Wi-Fi | ₹2,988",
-              "listed": 2988,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan · Free Wi-Fi | ₹2,390",
-              "listed": 2390,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier - Sector 50 | Official site | ₹2,293",
-          "directListed": 2293,
-          "directMember": null
-        },
-        {
-          "id": "premier-near-sector-44-corporate-hub",
-          "name": "Saltstayz Premier Near Sector 44 Corporate Hub",
-          "brand": "Premier",
-          "city": "Gurugram",
-          "matchedName": "Saltstayz Residences Sector 45",
-          "nameMismatch": false,
-          "direct": 3165,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 4036,
-            "booking": 3575,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Saltstayz.com",
-            "price": 3165,
-            "raw": "Saltstayz Residences Sector 45 | Official site | ₹3,165"
-          },
-          "status": "direct_lowest",
-          "deviations": [],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan · Free Wi-Fi | ₹3,575",
-              "listed": 3575,
-              "allIn": null
-            },
-            "agoda": {
-              "raw": "Agoda | ₹4,036",
-              "listed": 4036,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Residences Sector 45 | Official site | ₹3,165",
-          "directListed": 3165,
-          "directMember": null
-        },
-        {
-          "id": "premier-noida-sector-135-expressway",
-          "name": "Saltstayz Premier Noida Sector 135 Expressway",
-          "brand": "Premier",
-          "city": "Noida",
-          "matchedName": "Saltstayz Premier— Noida Sector 135 Expressway",
-          "nameMismatch": false,
-          "direct": 2344,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 2845,
-            "booking": 2520,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Saltstayz.com",
-            "price": 2344,
-            "raw": "Saltstayz Premier— Noida Sector 135 Expressway | Official site | ₹2,344"
-          },
-          "status": "direct_lowest",
-          "deviations": [],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan · Free Wi-Fi · Free breakfast | Member discount available | ₹2,520 | Get price | Standard Double Room | 1 double bed",
-              "listed": 2520,
-              "allIn": null
-            },
-            "agoda": {
-              "raw": "Agoda | Free breakfast | ₹2,845",
-              "listed": 2845,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Premier— Noida Sector 135 Expressway | Official site | ₹2,344",
-          "directListed": 2344,
-          "directMember": null
-        },
-        {
-          "id": "trinity-chandigarh-mohali",
-          "name": "Saltstayz Trinity - Chandigarh Mohali",
-          "brand": "Trinity",
-          "city": "Mohali",
-          "matchedName": "Saltstayz Trinity - Chandigarh & Mohali",
-          "nameMismatch": false,
-          "direct": 4637,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": 5339,
-            "booking": 4729,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": {
-            "source": "Saltstayz.com",
-            "price": 4637,
-            "raw": "Saltstayz Trinity - Chandigarh & Mohali | Official site | ₹4,637"
-          },
-          "status": "direct_lowest",
-          "deviations": [],
-          "note": "",
-          "pricesFor": null,
-          "basis": "listed",
-          "otaRaw": {
-            "agoda": {
-              "raw": "Agoda | ₹5,339",
-              "listed": 5339,
-              "allIn": null
-            },
-            "booking": {
-              "raw": "Booking.com | Free cancellation until 1 Jan · Free Wi-Fi | ₹4,729",
-              "listed": 4729,
-              "allIn": null
-            }
-          },
-          "directRaw": "Saltstayz Trinity - Chandigarh & Mohali | Official site | ₹4,637",
-          "directListed": 4637,
-          "directMember": null
-        },
-        {
-          "id": "premier-noida-sector-18-metro",
-          "name": "Saltstayz Premier - Noida, Near Sector 18 Metro",
-          "brand": "Premier",
-          "city": "Noida",
           "matchedName": null,
           "nameMismatch": false,
           "direct": null,
@@ -1278,9 +735,55 @@
           },
           "others": [],
           "lowest": null,
-          "status": "not_on_google",
+          "status": "error",
           "deviations": [],
-          "note": "Google opened \"a results list\" instead of this hotel. Please check the search wording in config/properties.json.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIq8PrnZ3PyrsVGg0vZy8xMWwybTVjZ3p4EAE/prices?q=Saltstayz+Select+Nehru+Place+New+Friends+Colony+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIq8PrnZ3PyrsVGg0vZy8xMWwybTVjZ3p4EAE/prices?q=Saltstayz+Select+Nehru+Place+New+Friends+Colony+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "select-unitech-cyber-park",
+          "name": "Saltstayz Select - Unitech Cyber Park",
+          "brand": "Select",
+          "city": "Gurugram",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI5azxht3X0eglGg0vZy8xMXNibDYzNHoxEAE/prices?q=Saltstayz+Select+Unitech+Cyber+Park+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI5azxht3X0eglGg0vZy8xMXNibDYzNHoxEAE/prices?q=Saltstayz+Select+Unitech+Cyber+Park+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "trinity-chandigarh-mohali",
+          "name": "Saltstayz Trinity - Chandigarh Mohali",
+          "brand": "Trinity",
+          "city": "Mohali",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Trinity+Chandigarh+Mohali&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Trinity+Chandigarh+Mohali&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgCGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         }
       ]
@@ -1296,9 +799,9 @@
         "directLowest": 0,
         "otaLower": 0,
         "directMissing": 0,
-        "notOnGoogle": 1,
+        "notOnGoogle": 0,
         "unavailable": 0,
-        "errors": 32,
+        "errors": 33,
         "pctDirectLowest": null,
         "avgGapNearestOta": null,
         "avgGapWhereDirectLowest": null,
@@ -1325,7 +828,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI7cmm3cSMuKxuGg0vZy8xMWY1ZDNuc3oyEAE/prices?q=Golden+Tulip+Gurugram+Manesar&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI7cmm3cSMuKxuGg0vZy8xMWY1ZDNuc3oyEAE/prices?q=Golden+Tulip+Gurugram+Manesar&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1348,7 +851,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Patio+Farms+by+Saltstayz&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Patio+Farms+by+Saltstayz&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1371,7 +874,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI0JrU34Pfz5M6Gg0vZy8xMXp5czIxMDhqEAE/prices?q=Pause+by+Saltstayz+East+of+Kailash+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI0JrU34Pfz5M6Gg0vZy8xMXp5czIxMDhqEAE/prices?q=Pause+by+Saltstayz+East+of+Kailash+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1394,7 +897,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Pause+by+Saltstayz+MG+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Pause+by+Saltstayz+MG+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1417,7 +920,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChoI44G5qNKl7bfSARoNL2cvMTF4a2xicV9tdxAB/prices?q=Saltstayz+Autograph+Advant+Sector+144+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChoI44G5qNKl7bfSARoNL2cvMTF4a2xicV9tdxAB/prices?q=Saltstayz+Autograph+Advant+Sector+144+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1440,7 +943,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChoIyt-J-OHVyJzoARoNL2cvMTF6MTJmMmtiehAB/prices?q=Saltstayz+Autograph+Rishikesh+Triveni+Ghat&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChoIyt-J-OHVyJzoARoNL2cvMTF6MTJmMmtiehAB/prices?q=Saltstayz+Autograph+Rishikesh+Triveni+Ghat&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1463,7 +966,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI6ovtnpPO_cgwGg0vZy8xMXg2dnBrY3RrEAE/prices?q=Saltstayz+Autograph+Connaught+Place+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI6ovtnpPO_cgwGg0vZy8xMXg2dnBrY3RrEAE/prices?q=Saltstayz+Autograph+Connaught+Place+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1486,7 +989,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIucmiyeuhuOxvGg0vZy8xMW1ja3BrNmxoEAE/prices?q=Saltstayz+Premier+Arjun+Marg+Golf+Course+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIucmiyeuhuOxvGg0vZy8xMW1ja3BrNmxoEAE/prices?q=Saltstayz+Premier+Arjun+Marg+Golf+Course+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1509,7 +1012,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI7L6Yo9K4_bFxGg0vZy8xMXpidHp4OHg4EAE/prices?q=Saltstayz+Premier+Hebbal+Airport+Road+Bengaluru&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI7L6Yo9K4_bFxGg0vZy8xMXpidHp4OHg4EAE/prices?q=Saltstayz+Premier+Hebbal+Airport+Road+Bengaluru&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1532,7 +1035,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI1Yi8tqHt8LhsGg0vZy8xMXRrYmt4YnN0EAE/prices?q=Saltstayz+Premier+Cyber+Hub+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI1Yi8tqHt8LhsGg0vZy8xMXRrYmt4YnN0EAE/prices?q=Saltstayz+Premier+Cyber+Hub+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1555,7 +1058,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIn_e7zcDz6MwWGg0vZy8xMXZ6N2Z3c2pxEAE/prices?q=Saltstayz+Premier+Galleria+Market+Road+Sector+27+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIn_e7zcDz6MwWGg0vZy8xMXZ6N2Z3c2pxEAE/prices?q=Saltstayz+Premier+Galleria+Market+Road+Sector+27+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1578,7 +1081,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIzJer6fr3l7plGg0vZy8xMXYzbnNtd3dzEAE/prices?q=Saltstayz+Premier+Golf+Course+Extension+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIzJer6fr3l7plGg0vZy8xMXYzbnNtd3dzEAE/prices?q=Saltstayz+Premier+Golf+Course+Extension+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1601,7 +1104,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Golf+Course+Road+Sector+42+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Golf+Course+Road+Sector+42+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1624,7 +1127,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Manesar+Sector+86+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Manesar+Sector+86+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1647,7 +1150,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Medicity+Medanta+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Medicity+Medanta+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1670,7 +1173,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIx42vtsvRodJwGg0vZy8xMXgxNjM5MzVwEAE/prices?q=Saltstayz+Premier+Naraina+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIx42vtsvRodJwGg0vZy8xMXgxNjM5MzVwEAE/prices?q=Saltstayz+Premier+Naraina+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1693,7 +1196,30 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI27_Hjrr--6wBGg0vZy8xMXZzenlyOGN2EAE/prices?q=Saltstayz+Premier+Sector+57+Golf+Course+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI27_Hjrr--6wBGg0vZy8xMXZzenlyOGN2EAE/prices?q=Saltstayz+Premier+Sector+57+Golf+Course+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-noida-sector-18-metro",
+          "name": "Saltstayz Premier - Noida, Near Sector 18 Metro",
+          "brand": "Premier",
+          "city": "Noida",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Sector+26+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Sector+26+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1716,7 +1242,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Paschim+Vihar+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Paschim+Vihar+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1739,7 +1265,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Pitampura+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Pitampura+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1762,7 +1288,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIwb7Ug6r6saZ8Gg0vZy8xMXpjdHE3YnNuEAE/prices?q=Saltstayz+Premier+Sector+15+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIwb7Ug6r6saZ8Gg0vZy8xMXpjdHE3YnNuEAE/prices?q=Saltstayz+Premier+Sector+15+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1785,7 +1311,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChoIuefjk_P9wI2XARoNL2cvMTF4a2R5cGQzYhAB/prices?q=Saltstayz+Premier+Sector+50+Golf+Course+Extension+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChoIuefjk_P9wI2XARoNL2cvMTF4a2R5cGQzYhAB/prices?q=Saltstayz+Premier+Sector+50+Golf+Course+Extension+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1808,7 +1334,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI1MTjuuOAwvp3Gg0vZy8xMXo4MTB6cGh0EAE/prices?q=Saltstayz+Premier+Faridabad+Sarita+Vihar&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI1MTjuuOAwvp3Gg0vZy8xMXo4MTB6cGh0EAE/prices?q=Saltstayz+Premier+Faridabad+Sarita+Vihar&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1831,7 +1357,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIyfnV8rT2-e4_Gg0vZy8xMXo2MWhscTRtEAE/prices?q=Saltstayz+Premier+Millennium+City+Centre+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIyfnV8rT2-e4_Gg0vZy8xMXo2MWhscTRtEAE/prices?q=Saltstayz+Premier+Millennium+City+Centre+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1854,7 +1380,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Residences+Sector+45+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Residences+Sector+45+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1877,7 +1403,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChoIoPvx1IfRwarAARoNL2cvMTF6eXMxeWRsaBAB/prices?q=Saltstayz+Premier+Noida+Sector+135+Expressway&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChoIoPvx1IfRwarAARoNL2cvMTF6eXMxeWRsaBAB/prices?q=Saltstayz+Premier+Noida+Sector+135+Expressway&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1900,7 +1426,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Select+Golf+Course+Road+Sector+27+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Select+Golf+Course+Road+Sector+27+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1923,7 +1449,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Select+Sushant+Lok+Sector+57+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Select+Sushant+Lok+Sector+57+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1946,7 +1472,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIqfqK5KvP6PU-Gg0vZy8xMXZxcHF2cl92EAE/prices?q=Saltstayz+Select+Malcha+Chankyapuri&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIqfqK5KvP6PU-Gg0vZy8xMXZxcHF2cl92EAE/prices?q=Saltstayz+Select+Malcha+Chankyapuri&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1969,7 +1495,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Sector+46+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Sector+46+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -1992,7 +1518,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIq8PrnZ3PyrsVGg0vZy8xMWwybTVjZ3p4EAE/prices?q=Saltstayz+Select+Nehru+Place+New+Friends+Colony+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIq8PrnZ3PyrsVGg0vZy8xMWwybTVjZ3p4EAE/prices?q=Saltstayz+Select+Nehru+Place+New+Friends+Colony+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2015,7 +1541,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI5azxht3X0eglGg0vZy8xMXNibDYzNHoxEAE/prices?q=Saltstayz+Select+Unitech+Cyber+Park+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI5azxht3X0eglGg0vZy8xMXNibDYzNHoxEAE/prices?q=Saltstayz+Select+Unitech+Cyber+Park+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2038,30 +1564,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
-          "id": "premier-noida-sector-18-metro",
-          "name": "Saltstayz Premier - Noida, Near Sector 18 Metro",
-          "brand": "Premier",
-          "city": "Noida",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "not_on_google",
-          "deviations": [],
-          "note": "Google opened \"a results list\" instead of this hotel. Please check the search wording in config/properties.json.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Trinity+Chandigarh+Mohali&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Trinity+Chandigarh+Mohali&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgDGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         }
       ]
@@ -2077,9 +1580,9 @@
         "directLowest": 0,
         "otaLower": 0,
         "directMissing": 0,
-        "notOnGoogle": 1,
+        "notOnGoogle": 0,
         "unavailable": 0,
-        "errors": 32,
+        "errors": 33,
         "pctDirectLowest": null,
         "avgGapNearestOta": null,
         "avgGapWhereDirectLowest": null,
@@ -2106,7 +1609,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI7cmm3cSMuKxuGg0vZy8xMWY1ZDNuc3oyEAE/prices?q=Golden+Tulip+Gurugram+Manesar&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI7cmm3cSMuKxuGg0vZy8xMWY1ZDNuc3oyEAE/prices?q=Golden+Tulip+Gurugram+Manesar&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2129,7 +1632,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Patio+Farms+by+Saltstayz&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Patio+Farms+by+Saltstayz&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2152,7 +1655,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI0JrU34Pfz5M6Gg0vZy8xMXp5czIxMDhqEAE/prices?q=Pause+by+Saltstayz+East+of+Kailash+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI0JrU34Pfz5M6Gg0vZy8xMXp5czIxMDhqEAE/prices?q=Pause+by+Saltstayz+East+of+Kailash+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2175,7 +1678,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Pause+by+Saltstayz+MG+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Pause+by+Saltstayz+MG+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2198,7 +1701,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChoI44G5qNKl7bfSARoNL2cvMTF4a2xicV9tdxAB/prices?q=Saltstayz+Autograph+Advant+Sector+144+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChoI44G5qNKl7bfSARoNL2cvMTF4a2xicV9tdxAB/prices?q=Saltstayz+Autograph+Advant+Sector+144+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2221,7 +1724,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChoIyt-J-OHVyJzoARoNL2cvMTF6MTJmMmtiehAB/prices?q=Saltstayz+Autograph+Rishikesh+Triveni+Ghat&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChoIyt-J-OHVyJzoARoNL2cvMTF6MTJmMmtiehAB/prices?q=Saltstayz+Autograph+Rishikesh+Triveni+Ghat&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2244,7 +1747,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI6ovtnpPO_cgwGg0vZy8xMXg2dnBrY3RrEAE/prices?q=Saltstayz+Autograph+Connaught+Place+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI6ovtnpPO_cgwGg0vZy8xMXg2dnBrY3RrEAE/prices?q=Saltstayz+Autograph+Connaught+Place+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2267,7 +1770,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIucmiyeuhuOxvGg0vZy8xMW1ja3BrNmxoEAE/prices?q=Saltstayz+Premier+Arjun+Marg+Golf+Course+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIucmiyeuhuOxvGg0vZy8xMW1ja3BrNmxoEAE/prices?q=Saltstayz+Premier+Arjun+Marg+Golf+Course+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2290,7 +1793,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI7L6Yo9K4_bFxGg0vZy8xMXpidHp4OHg4EAE/prices?q=Saltstayz+Premier+Hebbal+Airport+Road+Bengaluru&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI7L6Yo9K4_bFxGg0vZy8xMXpidHp4OHg4EAE/prices?q=Saltstayz+Premier+Hebbal+Airport+Road+Bengaluru&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2313,7 +1816,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI1Yi8tqHt8LhsGg0vZy8xMXRrYmt4YnN0EAE/prices?q=Saltstayz+Premier+Cyber+Hub+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI1Yi8tqHt8LhsGg0vZy8xMXRrYmt4YnN0EAE/prices?q=Saltstayz+Premier+Cyber+Hub+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2336,7 +1839,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIn_e7zcDz6MwWGg0vZy8xMXZ6N2Z3c2pxEAE/prices?q=Saltstayz+Premier+Galleria+Market+Road+Sector+27+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIn_e7zcDz6MwWGg0vZy8xMXZ6N2Z3c2pxEAE/prices?q=Saltstayz+Premier+Galleria+Market+Road+Sector+27+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2359,7 +1862,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIzJer6fr3l7plGg0vZy8xMXYzbnNtd3dzEAE/prices?q=Saltstayz+Premier+Golf+Course+Extension+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIzJer6fr3l7plGg0vZy8xMXYzbnNtd3dzEAE/prices?q=Saltstayz+Premier+Golf+Course+Extension+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2382,7 +1885,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Golf+Course+Road+Sector+42+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Golf+Course+Road+Sector+42+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2405,7 +1908,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Manesar+Sector+86+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Manesar+Sector+86+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2428,7 +1931,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Medicity+Medanta+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Medicity+Medanta+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2451,7 +1954,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIx42vtsvRodJwGg0vZy8xMXgxNjM5MzVwEAE/prices?q=Saltstayz+Premier+Naraina+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIx42vtsvRodJwGg0vZy8xMXgxNjM5MzVwEAE/prices?q=Saltstayz+Premier+Naraina+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2474,7 +1977,30 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI27_Hjrr--6wBGg0vZy8xMXZzenlyOGN2EAE/prices?q=Saltstayz+Premier+Sector+57+Golf+Course+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI27_Hjrr--6wBGg0vZy8xMXZzenlyOGN2EAE/prices?q=Saltstayz+Premier+Sector+57+Golf+Course+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
+          "pricesFor": null
+        },
+        {
+          "id": "premier-noida-sector-18-metro",
+          "name": "Saltstayz Premier - Noida, Near Sector 18 Metro",
+          "brand": "Premier",
+          "city": "Noida",
+          "matchedName": null,
+          "nameMismatch": false,
+          "direct": null,
+          "otas": {
+            "makemytrip": null,
+            "goibibo": null,
+            "agoda": null,
+            "booking": null,
+            "ixigo": null,
+            "cleartrip": null
+          },
+          "others": [],
+          "lowest": null,
+          "status": "error",
+          "deviations": [],
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Sector+26+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Sector+26+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2497,7 +2023,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Paschim+Vihar+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Paschim+Vihar+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2520,7 +2046,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Premier+Pitampura+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Premier+Pitampura+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2543,7 +2069,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIwb7Ug6r6saZ8Gg0vZy8xMXpjdHE3YnNuEAE/prices?q=Saltstayz+Premier+Sector+15+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIwb7Ug6r6saZ8Gg0vZy8xMXpjdHE3YnNuEAE/prices?q=Saltstayz+Premier+Sector+15+Noida&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2566,7 +2092,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChoIuefjk_P9wI2XARoNL2cvMTF4a2R5cGQzYhAB/prices?q=Saltstayz+Premier+Sector+50+Golf+Course+Extension+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChoIuefjk_P9wI2XARoNL2cvMTF4a2R5cGQzYhAB/prices?q=Saltstayz+Premier+Sector+50+Golf+Course+Extension+Road+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2589,7 +2115,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI1MTjuuOAwvp3Gg0vZy8xMXo4MTB6cGh0EAE/prices?q=Saltstayz+Premier+Faridabad+Sarita+Vihar&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI1MTjuuOAwvp3Gg0vZy8xMXo4MTB6cGh0EAE/prices?q=Saltstayz+Premier+Faridabad+Sarita+Vihar&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2612,7 +2138,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIyfnV8rT2-e4_Gg0vZy8xMXo2MWhscTRtEAE/prices?q=Saltstayz+Premier+Millennium+City+Centre+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIyfnV8rT2-e4_Gg0vZy8xMXo2MWhscTRtEAE/prices?q=Saltstayz+Premier+Millennium+City+Centre+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2635,7 +2161,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Residences+Sector+45+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Residences+Sector+45+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2658,7 +2184,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChoIoPvx1IfRwarAARoNL2cvMTF6eXMxeWRsaBAB/prices?q=Saltstayz+Premier+Noida+Sector+135+Expressway&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChoIoPvx1IfRwarAARoNL2cvMTF6eXMxeWRsaBAB/prices?q=Saltstayz+Premier+Noida+Sector+135+Expressway&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2681,7 +2207,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Select+Golf+Course+Road+Sector+27+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Select+Golf+Course+Road+Sector+27+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2704,7 +2230,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Select+Sushant+Lok+Sector+57+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Select+Sushant+Lok+Sector+57+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2727,7 +2253,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIqfqK5KvP6PU-Gg0vZy8xMXZxcHF2cl92EAE/prices?q=Saltstayz+Select+Malcha+Chankyapuri&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIqfqK5KvP6PU-Gg0vZy8xMXZxcHF2cl92EAE/prices?q=Saltstayz+Select+Malcha+Chankyapuri&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2750,7 +2276,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Sector+46+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Sector+46+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2773,7 +2299,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkIq8PrnZ3PyrsVGg0vZy8xMWwybTVjZ3p4EAE/prices?q=Saltstayz+Select+Nehru+Place+New+Friends+Colony+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkIq8PrnZ3PyrsVGg0vZy8xMWwybTVjZ3p4EAE/prices?q=Saltstayz+Select+Nehru+Place+New+Friends+Colony+New+Delhi&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2796,7 +2322,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/hotels/entity/ChkI5azxht3X0eglGg0vZy8xMXNibDYzNHoxEAE/prices?q=Saltstayz+Select+Unitech+Cyber+Park+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/hotels/entity/ChkI5azxht3X0eglGg0vZy8xMXNibDYzNHoxEAE/prices?q=Saltstayz+Select+Unitech+Cyber+Park+Gurugram&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         },
         {
@@ -2819,30 +2345,7 @@
           "lowest": null,
           "status": "error",
           "deviations": [],
-          "note": "Crawl failed: Google showed a CAPTCHA / unusual-traffic page. Run from a normal network or use PROVIDER=serpapi.",
-          "pricesFor": null
-        },
-        {
-          "id": "premier-noida-sector-18-metro",
-          "name": "Saltstayz Premier - Noida, Near Sector 18 Metro",
-          "brand": "Premier",
-          "city": "Noida",
-          "matchedName": null,
-          "nameMismatch": false,
-          "direct": null,
-          "otas": {
-            "makemytrip": null,
-            "goibibo": null,
-            "agoda": null,
-            "booking": null,
-            "ixigo": null,
-            "cleartrip": null
-          },
-          "others": [],
-          "lowest": null,
-          "status": "not_on_google",
-          "deviations": [],
-          "note": "Google opened \"a results list\" instead of this hotel. Please check the search wording in config/properties.json.",
+          "note": "Crawl failed: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/travel/search?q=Saltstayz+Trinity+Chandigarh+Mohali&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\nCall log:\n  - navigating to \"https://www.google.com/travel/search?q=Saltstayz+Trinity+Chandigarh+Mohali&hl=en-IN&gl=in&curr=INR&ts=CAEaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgEGAEyAggBKgkKBToDSU5SGgA\", waiting until \"domcontentloaded\"\n",
           "pricesFor": null
         }
       ]
@@ -2857,7 +2360,7 @@
         "SMTP_PASS"
       ],
       "sent": false,
-      "reason": "Missing SMTP_HOST, SMTP_USER, SMTP_PASS"
+      "reason": "No email sender is connected yet, so no alerts went out for this run. (missing SMTP_HOST, SMTP_USER, SMTP_PASS)"
     },
     "whatsapp": {
       "configured": false,
@@ -2868,11 +2371,37 @@
       ],
       "via": "meta",
       "sent": false,
-      "reason": "Missing WHATSAPP_TOKEN, WHATSAPP_PHONE_ID, WHATSAPP_TEMPLATE"
+      "reason": "Needs a WhatsApp Business number and an approved message template. (missing WHATSAPP_TOKEN, WHATSAPP_PHONE_ID, WHATSAPP_TEMPLATE)"
     }
   },
   "diff": {
-    "added": [
+    "added": [],
+    "ongoing": [],
+    "resolved": [
+      {
+        "propertyId": "premier-arjun-marg",
+        "property": "Saltstayz Premier - Arjun Marg & Golf Course Road",
+        "window": "D0",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Yatra",
+        "otaPrice": 2187,
+        "direct": 2535,
+        "gapRupees": 348,
+        "gapPercent": 13.7,
+        "kind": "ota_lower"
+      },
+      {
+        "propertyId": "premier-galleria-sector-27",
+        "property": "Saltstayz Premier - Galleria Market Road & Sector 27",
+        "window": "D0",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Yatra",
+        "otaPrice": 2096,
+        "direct": 2424,
+        "gapRupees": 328,
+        "gapPercent": 13.5,
+        "kind": "ota_lower"
+      },
       {
         "propertyId": "premier-galleria-sector-27",
         "property": "Saltstayz Premier - Galleria Market Road & Sector 27",
@@ -2886,6 +2415,18 @@
         "kind": "ota_lower"
       },
       {
+        "propertyId": "premier-golf-course-extension-road",
+        "property": "Saltstayz Premier - Golf Course Extension Road",
+        "window": "D0",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Yatra",
+        "otaPrice": 2328,
+        "direct": 2651,
+        "gapRupees": 323,
+        "gapPercent": 12.2,
+        "kind": "ota_lower"
+      },
+      {
         "propertyId": "autograph-rishikesh",
         "property": "Saltstayz Autograph - Rishikesh Near Triveni Ghat",
         "window": "D0",
@@ -2895,6 +2436,18 @@
         "direct": 10835,
         "gapRupees": 519,
         "gapPercent": 4.8,
+        "kind": "ota_lower"
+      },
+      {
+        "propertyId": "autograph-rishikesh",
+        "property": "Saltstayz Autograph - Rishikesh Near Triveni Ghat",
+        "window": "D0",
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Yatra",
+        "otaPrice": 10483,
+        "direct": 10835,
+        "gapRupees": 352,
+        "gapPercent": 3.2,
         "kind": "ota_lower"
       },
       {
@@ -2922,68 +2475,6 @@
         "kind": "ota_lower"
       },
       {
-        "propertyId": "select-nehru-place",
-        "property": "Saltstayz Select - Nehru Place & New Friends Colony",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
-        "source": "Yatra",
-        "otaPrice": 2267,
-        "direct": null,
-        "gapRupees": null,
-        "gapPercent": null,
-        "kind": "direct_missing"
-      }
-    ],
-    "ongoing": [
-      {
-        "propertyId": "premier-arjun-marg",
-        "property": "Saltstayz Premier - Arjun Marg & Golf Course Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
-        "source": "Yatra",
-        "otaPrice": 2187,
-        "direct": 2535,
-        "gapRupees": 348,
-        "gapPercent": 13.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-galleria-sector-27",
-        "property": "Saltstayz Premier - Galleria Market Road & Sector 27",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
-        "source": "Yatra",
-        "otaPrice": 2096,
-        "direct": 2424,
-        "gapRupees": 328,
-        "gapPercent": 13.5,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-golf-course-extension-road",
-        "property": "Saltstayz Premier - Golf Course Extension Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
-        "source": "Yatra",
-        "otaPrice": 2328,
-        "direct": 2651,
-        "gapRupees": 323,
-        "gapPercent": 12.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "autograph-rishikesh",
-        "property": "Saltstayz Autograph - Rishikesh Near Triveni Ghat",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
-        "source": "Yatra",
-        "otaPrice": 10483,
-        "direct": 10835,
-        "gapRupees": 352,
-        "gapPercent": 3.2,
-        "kind": "ota_lower"
-      },
-      {
         "propertyId": "premier-faridabad-sarita-vihar",
         "property": "Saltstayz Premier Faridabad Near Sarita Vihar",
         "window": "D0",
@@ -2994,436 +2485,14 @@
         "gapRupees": null,
         "gapPercent": null,
         "kind": "direct_missing"
-      }
-    ],
-    "resolved": [
-      {
-        "propertyId": "premier-millenium-city-centre",
-        "property": "Saltstayz Premier Millenium City Centre",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Agoda",
-        "otaPrice": 2336,
-        "direct": 2888,
-        "gapRupees": 552,
-        "gapPercent": 19.1,
-        "kind": "ota_lower"
       },
       {
-        "propertyId": "premier-millenium-city-centre",
-        "property": "Saltstayz Premier Millenium City Centre",
+        "propertyId": "select-nehru-place",
+        "property": "Saltstayz Select - Nehru Place & New Friends Colony",
         "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2602,
-        "direct": 2888,
-        "gapRupees": 286,
-        "gapPercent": 9.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-medicity",
-        "property": "Saltstayz Premier - Medicity (Near Medanta)",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 1966,
-        "direct": 2283,
-        "gapRupees": 317,
-        "gapPercent": 13.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-medicity",
-        "property": "Saltstayz Premier - Medicity (Near Medanta)",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Cleartrip",
-        "otaPrice": 2114,
-        "direct": 2283,
-        "gapRupees": 169,
-        "gapPercent": 7.4,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-faridabad-sarita-vihar",
-        "property": "Saltstayz Premier Faridabad Near Sarita Vihar",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Booking.com",
-        "otaPrice": 2353,
-        "direct": 2671,
-        "gapRupees": 318,
-        "gapPercent": 11.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-faridabad-sarita-vihar",
-        "property": "Saltstayz Premier Faridabad Near Sarita Vihar",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2498,
-        "direct": 2671,
-        "gapRupees": 173,
-        "gapPercent": 6.5,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-faridabad-sarita-vihar",
-        "property": "Saltstayz Premier Faridabad Near Sarita Vihar",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Cleartrip",
-        "otaPrice": 2566,
-        "direct": 2671,
-        "gapRupees": 105,
-        "gapPercent": 3.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-faridabad-sarita-vihar",
-        "property": "Saltstayz Premier Faridabad Near Sarita Vihar",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Goibibo",
-        "otaPrice": 2595,
-        "direct": 2671,
-        "gapRupees": 76,
-        "gapPercent": 2.8,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "autograph-advant-sector-144",
-        "property": "Saltstayz Autograph - Advant & Sector 144",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2393,
-        "direct": 2661,
-        "gapRupees": 268,
-        "gapPercent": 10.1,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "autograph-advant-sector-144",
-        "property": "Saltstayz Autograph - Advant & Sector 144",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2590,
-        "direct": 2661,
-        "gapRupees": 71,
-        "gapPercent": 2.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-paschim-vihar",
-        "property": "Saltstayz Premier - Paschim Vihar",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2894,
-        "direct": 3216,
-        "gapRupees": 322,
-        "gapPercent": 10,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-paschim-vihar",
-        "property": "Saltstayz Premier - Paschim Vihar",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2936,
-        "direct": 3216,
-        "gapRupees": 280,
-        "gapPercent": 8.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-naraina",
-        "property": "Saltstayz Premier - Naraina, Central Delhi",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2575,
-        "direct": 2858,
-        "gapRupees": 283,
-        "gapPercent": 9.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-naraina",
-        "property": "Saltstayz Premier - Naraina, Central Delhi",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2781,
-        "direct": 2858,
-        "gapRupees": 77,
-        "gapPercent": 2.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-naraina",
-        "property": "Saltstayz Premier - Naraina, Central Delhi",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Goibibo",
-        "otaPrice": 2808,
-        "direct": 2858,
-        "gapRupees": 50,
-        "gapPercent": 1.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "select-golf-course-road-sector-57",
-        "property": "Saltstayz Select - Golf Course Road & Sector 57",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Booking.com",
-        "otaPrice": 1506,
-        "direct": 1658,
-        "gapRupees": 152,
-        "gapPercent": 9.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "select-golf-course-road-sector-57",
-        "property": "Saltstayz Select - Golf Course Road & Sector 57",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 1554,
-        "direct": 1658,
-        "gapRupees": 104,
-        "gapPercent": 6.3,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "select-golf-course-road-sector-57",
-        "property": "Saltstayz Select - Golf Course Road & Sector 57",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 1650,
-        "direct": 1658,
-        "gapRupees": 8,
-        "gapPercent": 0.5,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-arjun-marg",
-        "property": "Saltstayz Premier - Arjun Marg & Golf Course Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2174,
-        "direct": 2369,
-        "gapRupees": 195,
-        "gapPercent": 8.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-arjun-marg",
-        "property": "Saltstayz Premier - Arjun Marg & Golf Course Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2174,
-        "direct": 2369,
-        "gapRupees": 195,
-        "gapPercent": 8.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-arjun-marg",
-        "property": "Saltstayz Premier - Arjun Marg & Golf Course Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Goibibo",
-        "otaPrice": 2269,
-        "direct": 2369,
-        "gapRupees": 100,
-        "gapPercent": 4.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-cyber-hub",
-        "property": "Saltstayz Premier - Cyber Hub",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2298,
-        "direct": 2500,
-        "gapRupees": 202,
-        "gapPercent": 8.1,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-cyber-hub",
-        "property": "Saltstayz Premier - Cyber Hub",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Goibibo",
-        "otaPrice": 2454,
-        "direct": 2500,
-        "gapRupees": 46,
-        "gapPercent": 1.8,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-sector-50-golf-course-ext-road",
-        "property": "Saltstayz Premier - Sector 50 & Golf Course Ext Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 1901,
-        "direct": 2066,
-        "gapRupees": 165,
-        "gapPercent": 8,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-bengaluru-hebbal",
-        "property": "Saltstayz Premier - Bengaluru Hebbal Airport Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 3262,
-        "direct": 3422,
-        "gapRupees": 160,
-        "gapPercent": 4.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-bengaluru-hebbal",
-        "property": "Saltstayz Premier - Bengaluru Hebbal Airport Road",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 3400,
-        "direct": 3422,
-        "gapRupees": 22,
-        "gapPercent": 0.6,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-golf-course-road-sector-42",
-        "property": "Saltstayz Premier - Golf Course Road & Sector 42",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2743,
-        "direct": 2853,
-        "gapRupees": 110,
-        "gapPercent": 3.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-golf-course-road-sector-42",
-        "property": "Saltstayz Premier - Golf Course Road & Sector 42",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Agoda",
-        "otaPrice": 2790,
-        "direct": 2853,
-        "gapRupees": 63,
-        "gapPercent": 2.2,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-golf-course-road-sector-42",
-        "property": "Saltstayz Premier - Golf Course Road & Sector 42",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Cleartrip",
-        "otaPrice": 2851,
-        "direct": 2853,
-        "gapRupees": 2,
-        "gapPercent": 0.1,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-galleria-sector-27",
-        "property": "Saltstayz Premier - Galleria Market Road & Sector 27",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2196,
-        "direct": 2258,
-        "gapRupees": 62,
-        "gapPercent": 2.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-near-sector-44-corporate-hub",
-        "property": "Saltstayz Premier Near Sector 44 Corporate Hub",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2544,
-        "direct": 2621,
-        "gapRupees": 77,
-        "gapPercent": 2.9,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-near-sector-44-corporate-hub",
-        "property": "Saltstayz Premier Near Sector 44 Corporate Hub",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2551,
-        "direct": 2621,
-        "gapRupees": 70,
-        "gapPercent": 2.7,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-pitampura",
-        "property": "Saltstayz Premier - Pitampura",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "ixigo",
-        "otaPrice": 2520,
-        "direct": 2586,
-        "gapRupees": 66,
-        "gapPercent": 2.6,
-        "kind": "ota_lower"
-      },
-      {
-        "propertyId": "premier-manesar-sector-86",
-        "property": "Saltstayz Premier - Manesar & Sector 86",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Bluepillow",
-        "otaPrice": 3712,
-        "direct": null,
-        "gapRupees": null,
-        "gapPercent": null,
-        "kind": "direct_missing"
-      },
-      {
-        "propertyId": "premier-sector-15-noida",
-        "property": "Saltstayz Premier - Sector 15 Noida",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "MakeMyTrip",
-        "otaPrice": 2548,
-        "direct": null,
-        "gapRupees": null,
-        "gapPercent": null,
-        "kind": "direct_missing"
-      },
-      {
-        "propertyId": "select-malcha-chanakyapuri",
-        "property": "Saltstayz Select - Malcha & Chanakyapuri",
-        "window": "D0",
-        "windowLabel": "Same-day check-in · Wed 30 Dec → Thu 31 Dec",
-        "source": "Tripadvisor",
-        "otaPrice": 4490,
+        "windowLabel": "Same-day check-in · Fri 1 Jan → Sat 2 Jan",
+        "source": "Yatra",
+        "otaPrice": 2267,
         "direct": null,
         "gapRupees": null,
         "gapPercent": null,
